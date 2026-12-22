@@ -13,19 +13,19 @@ msgstr ""
 "X-Domain: transparai\n"
 
 #. Plugin Name of the plugin
-#: transparai.php
+#: transparai.php:3
 msgid "TransparAI: EU AI Act Compliance, AI Disclosure & AI Image Detection"
 msgstr ""
 "TransparAI: Conformitate EU AI Act, marcarea conținutului IA & detectarea "
 "imaginilor IA"
 
 #. Plugin URI of the plugin
-#: transparai.php
+#: transparai.php:4
 msgid "https://wordpress.org/plugins/transparai/"
 msgstr "https://wordpress.org/plugins/transparai/"
 
 #. Description of the plugin
-#: transparai.php
+#: transparai.php:5
 msgid ""
 "Detect AI images via C2PA and IPTC, disclose AI content and chatbots, track "
 "EU AI Act readiness with a score, self-assessment and compliance report."
@@ -34,12 +34,12 @@ msgstr ""
 " urmărește pregătirea EU AI Act cu scor, autoevaluare și raport."
 
 #. Author of the plugin
-#: transparai.php
+#: transparai.php:9
 msgid "Patrick Schlesinger"
 msgstr "Patrick Schlesinger"
 
 #. Author URI of the plugin
-#: transparai.php
+#: transparai.php:10
 msgid "https://www.cms-admins.de/"
 msgstr "https://www.cms-admins.de/"
 
@@ -100,11 +100,11 @@ msgstr "modificat după verificare"
 msgid "All AI levels"
 msgstr "Toate nivelurile IA"
 
-#: admin/class-content-label.php:315 admin/class-dashboard.php:929
+#: admin/class-content-label.php:315 admin/class-dashboard.php:937
 msgid "Any AI involvement"
 msgstr "Orice implicare a IA"
 
-#: admin/class-content-label.php:316 admin/class-dashboard.php:933
+#: admin/class-content-label.php:316 admin/class-dashboard.php:941
 #: includes/class-notice.php:151
 msgid "Not classified"
 msgstr "Neclasificat"
@@ -117,8 +117,8 @@ msgstr "&mdash; Fără modificare &mdash;"
 msgid "Remove classification"
 msgstr "Elimină clasificarea"
 
-#: admin/class-dashboard.php:51 admin/class-dashboard.php:465
-#: admin/class-dashboard.php:1074
+#: admin/class-dashboard.php:51 admin/class-dashboard.php:473
+#: admin/class-dashboard.php:1082
 msgid "Dashboard"
 msgstr "Panou de control"
 
@@ -126,19 +126,19 @@ msgstr "Panou de control"
 msgid "Assessment"
 msgstr "Autoevaluare"
 
-#: admin/class-dashboard.php:53 admin/class-dashboard.php:1173
+#: admin/class-dashboard.php:53 admin/class-dashboard.php:1181
 msgid "AI Systems"
 msgstr "Sisteme IA"
 
-#: admin/class-dashboard.php:54 admin/class-dashboard.php:1172
+#: admin/class-dashboard.php:54 admin/class-dashboard.php:1180
 msgid "AI Content"
 msgstr "Conținut IA"
 
-#: admin/class-dashboard.php:55 admin/class-dashboard.php:1171
+#: admin/class-dashboard.php:55 admin/class-dashboard.php:1179
 msgid "AI Images"
 msgstr "Imagini IA"
 
-#: admin/class-dashboard.php:60 admin/class-dashboard.php:504
+#: admin/class-dashboard.php:60 admin/class-dashboard.php:512
 #: admin/class-settings.php:188
 msgid "Settings"
 msgstr "Setări"
@@ -181,8 +181,8 @@ msgid "Not legal advice, no liability"
 msgstr "Fără consultanță juridică, fără răspundere"
 
 #: admin/class-dashboard.php:157 admin/class-dashboard.php:212
-#: admin/class-dashboard.php:601 admin/class-dashboard.php:671
-#: admin/class-dashboard.php:864
+#: admin/class-dashboard.php:609 admin/class-dashboard.php:679
+#: admin/class-dashboard.php:872
 msgid "You are not allowed to do this."
 msgstr "Nu ai permisiunea să faci asta."
 
@@ -254,7 +254,7 @@ msgid "Readiness score"
 msgstr "Scor de pregătire"
 
 #. translators: 1: met checks, 2: total checks.
-#: admin/class-dashboard.php:288 admin/class-dashboard.php:1045
+#: admin/class-dashboard.php:288 admin/class-dashboard.php:1053
 #, php-format
 msgid "%1$d of %2$d checks done"
 msgstr "%1$d din %2$d verificări finalizate"
@@ -268,7 +268,7 @@ msgstr ""
 "propriei stări. Este o autoverificare tehnică, nu o evaluare juridică."
 
 #: admin/class-dashboard.php:298 admin/class-dashboard.php:302
-#: admin/class-dashboard.php:1060 admin/class-wizard.php:457
+#: admin/class-dashboard.php:1068 admin/class-wizard.php:457
 msgid "Open"
 msgstr "Deschise"
 
@@ -294,7 +294,7 @@ msgstr "în vigoare de %s"
 msgid "in %s"
 msgstr "în %s"
 
-#: admin/class-dashboard.php:371 admin/class-dashboard.php:1160
+#: admin/class-dashboard.php:371 admin/class-dashboard.php:1168
 #: admin/class-settings.php:891
 msgid "Recent activity"
 msgstr "Activitate recentă"
@@ -323,59 +323,59 @@ msgstr "Detalii"
 msgid "By"
 msgstr "De către"
 
-#: admin/class-dashboard.php:388 admin/class-media-library.php:561
+#: admin/class-dashboard.php:388 admin/class-media-library.php:571
 msgid "system"
 msgstr "sistem"
 
-#: admin/class-dashboard.php:469
+#: admin/class-dashboard.php:477
 msgid "The first-run setup is not finished yet."
 msgstr "Configurarea inițială nu este încă finalizată."
 
-#: admin/class-dashboard.php:470 admin/class-settings.php:946
+#: admin/class-dashboard.php:478 admin/class-settings.php:946
 msgid "Open setup"
 msgstr "Deschide configurarea"
 
-#: admin/class-dashboard.php:479
+#: admin/class-dashboard.php:487
 msgid "At a glance"
 msgstr "Dintr-o privire"
 
-#: admin/class-dashboard.php:483 admin/class-dashboard.php:1100
+#: admin/class-dashboard.php:491 admin/class-dashboard.php:1108
 msgid "AI-written posts"
 msgstr "Articole scrise cu IA"
 
-#: admin/class-dashboard.php:487
+#: admin/class-dashboard.php:495
 msgid "Labeled media"
 msgstr "Media etichetate"
 
-#: admin/class-dashboard.php:491 admin/class-dashboard.php:1097
+#: admin/class-dashboard.php:499 admin/class-dashboard.php:1105
 #: admin/class-settings.php:931
 msgid "Waiting for review"
 msgstr "În așteptarea verificării"
 
-#: admin/class-dashboard.php:495 admin/class-dashboard.php:1101
+#: admin/class-dashboard.php:503 admin/class-dashboard.php:1109
 #: admin/class-settings.php:240
 msgid "AI systems"
 msgstr "Sisteme IA"
 
-#: admin/class-dashboard.php:499 admin/class-dashboard.php:526
-#: admin/class-dashboard.php:1075 admin/class-settings.php:817
+#: admin/class-dashboard.php:507 admin/class-dashboard.php:534
+#: admin/class-dashboard.php:1083 admin/class-settings.php:817
 msgid "Self-assessment"
 msgstr "Autoevaluare"
 
-#: admin/class-dashboard.php:500
+#: admin/class-dashboard.php:508
 msgid "AI literacy checklist"
 msgstr "Listă de verificare pentru alfabetizarea IA"
 
-#: admin/class-dashboard.php:501 admin/class-dashboard.php:660
-#: admin/class-dashboard.php:1076
+#: admin/class-dashboard.php:509 admin/class-dashboard.php:668
+#: admin/class-dashboard.php:1084
 msgid "Compliance report"
 msgstr "Raport de conformitate"
 
-#: admin/class-dashboard.php:502 admin/class-settings.php:942
+#: admin/class-dashboard.php:510 admin/class-settings.php:942
 msgid "Export audit CSV"
 msgstr "Exportă auditul CSV"
 
-#: admin/class-dashboard.php:529
+#: admin/class-dashboard.php:537
 msgid ""
 "Which transparency duties of the EU AI Act apply to a website depends on how"
 " it actually uses AI: a site without a chatbot has nothing to disclose about"
@@ -397,7 +397,7 @@ msgstr ""
 "contează la scorul de pregătire și sunt tipărite în raportul de "
 "conformitate."
 
-#: admin/class-dashboard.php:530
+#: admin/class-dashboard.php:538
 msgid ""
 "Stored on this site only, nothing is sent anywhere. Come back and update the"
 " answers whenever the site starts or stops using AI in one of these ways."
@@ -406,35 +406,35 @@ msgstr ""
 "actualizează răspunsurile ori de câte ori site-ul începe sau încetează să "
 "folosească IA într-unul dintre aceste moduri."
 
-#: admin/class-dashboard.php:538 admin/class-settings.php:573
+#: admin/class-dashboard.php:546 admin/class-settings.php:573
 #: admin/class-settings.php:805 admin/class-wizard.php:297
 msgid "Yes"
 msgstr "Da"
 
-#: admin/class-dashboard.php:539 admin/class-settings.php:574
+#: admin/class-dashboard.php:547 admin/class-settings.php:574
 #: admin/class-settings.php:806 admin/class-wizard.php:298
 msgid "No"
 msgstr "Nu"
 
-#: admin/class-dashboard.php:542
+#: admin/class-dashboard.php:550
 msgid "Save answers"
 msgstr "Salvează răspunsurile"
 
 #. translators: 1: name, 2: date.
-#: admin/class-dashboard.php:550 admin/class-dashboard.php:650
+#: admin/class-dashboard.php:558 admin/class-dashboard.php:658
 #, php-format
 msgid "Last saved by %1$s on %2$s."
 msgstr "Salvat ultima dată de %1$s pe %2$s."
 
-#: admin/class-dashboard.php:551 admin/class-dashboard.php:651
+#: admin/class-dashboard.php:559 admin/class-dashboard.php:659
 msgid "unknown"
 msgstr "necunoscut"
 
-#: admin/class-dashboard.php:561 admin/class-dashboard.php:587
+#: admin/class-dashboard.php:569 admin/class-dashboard.php:595
 msgid "Your to-do list"
 msgstr "Lista ta de sarcini"
 
-#: admin/class-dashboard.php:564
+#: admin/class-dashboard.php:572
 msgid ""
 "You answered every question with no. Keep the answers current when the site "
 "starts using AI; the Article 4 checklist below still documents your "
@@ -444,19 +444,19 @@ msgstr ""
 "ul începe să folosească IA; lista de verificare pentru articolul 4 de mai "
 "jos documentează oricum faptul că ești la curent."
 
-#: admin/class-dashboard.php:568
+#: admin/class-dashboard.php:576
 msgid "Use of AI"
 msgstr "Utilizarea IA"
 
-#: admin/class-dashboard.php:569 admin/class-settings.php:821
+#: admin/class-dashboard.php:577 admin/class-settings.php:821
 msgid "What the AI Act says"
 msgstr "Ce spune AI Act"
 
-#: admin/class-dashboard.php:570
+#: admin/class-dashboard.php:578
 msgid "Recommended action"
 msgstr "Acțiune recomandată"
 
-#: admin/class-dashboard.php:583
+#: admin/class-dashboard.php:591
 msgid ""
 "Provider is whoever built or trained the AI system, deployer is whoever uses"
 " it under their own authority; a website operator is usually the deployer. "
@@ -467,7 +467,7 @@ msgstr ""
 "operatorul unui site este de obicei implementatorul. Această prezentare este"
 " un ajutor tehnic, nu consultanță juridică."
 
-#: admin/class-dashboard.php:588
+#: admin/class-dashboard.php:596
 msgid ""
 "This overview appears once all six questions are answered and saved. For "
 "every use you confirmed it says what the AI Act asks and of whom, and which "
@@ -477,21 +477,21 @@ msgstr ""
 " și au fost salvate. Pentru fiecare utilizare pe care ai confirmat-o spune "
 "ce cere AI Act și de la cine, și ce pagină a modulului se ocupă de ea."
 
-#: admin/class-dashboard.php:620
+#: admin/class-dashboard.php:628
 msgid "AI literacy (Article 4)"
 msgstr "Alfabetizarea în domeniul IA (articolul 4)"
 
 #. translators: 1: done, 2: total.
-#: admin/class-dashboard.php:627
+#: admin/class-dashboard.php:635
 #, php-format
 msgid "%1$d of %2$d done"
 msgstr "%1$d din %2$d finalizate"
 
-#: admin/class-dashboard.php:642
+#: admin/class-dashboard.php:650
 msgid "Save checklist"
 msgstr "Salvează lista de verificare"
 
-#: admin/class-dashboard.php:658
+#: admin/class-dashboard.php:666
 msgid ""
 "Both parts of this screen end up in the compliance report, the document you "
 "keep for your records or hand to whoever asks."
@@ -499,12 +499,12 @@ msgstr ""
 "Ambele părți ale acestui ecran ajung în raportul de conformitate, documentul"
 " pe care îl păstrezi pentru arhiva ta sau îl dai celui care îl cere."
 
-#: admin/class-dashboard.php:698 admin/class-settings.php:614
+#: admin/class-dashboard.php:706 admin/class-settings.php:614
 #: admin/class-settings.php:836
 msgid "AI systems in use"
 msgstr "Sisteme IA în uz"
 
-#: admin/class-dashboard.php:701
+#: admin/class-dashboard.php:709
 msgid ""
 "Installed plugins are matched against a list of known AI tools that ships "
 "with this plugin; chatbots an AI answers in are included. Nothing is "
@@ -518,55 +518,55 @@ msgstr ""
 "IA."
 
 #. translators: %s: human time difference.
-#: admin/class-dashboard.php:706
+#: admin/class-dashboard.php:714
 #, php-format
 msgid "Last scan %s ago."
 msgstr "Ultima scanare acum %s."
 
-#: admin/class-dashboard.php:710
+#: admin/class-dashboard.php:718
 msgid "The visitor notice is currently off."
 msgstr "Notificarea pentru vizitatori este momentan dezactivată."
 
-#: admin/class-dashboard.php:732
+#: admin/class-dashboard.php:740
 msgid "No AI system detected or declared yet."
 msgstr "Niciun sistem IA detectat sau declarat încă."
 
-#: admin/class-dashboard.php:736
+#: admin/class-dashboard.php:744
 msgid "Visible"
 msgstr "Vizibil"
 
-#: admin/class-dashboard.php:435 admin/class-dashboard.php:737
+#: admin/class-dashboard.php:435 admin/class-dashboard.php:745
 #: admin/class-settings.php:840
 msgid "System"
 msgstr "Sistem"
 
-#: admin/class-dashboard.php:738 admin/class-dashboard.php:814
-#: admin/class-dashboard.php:826 admin/class-dashboard.php:847
+#: admin/class-dashboard.php:746 admin/class-dashboard.php:822
+#: admin/class-dashboard.php:834 admin/class-dashboard.php:855
 #: admin/class-settings.php:840
 msgid "Category"
 msgstr "Categorie"
 
-#: admin/class-dashboard.php:739 admin/class-settings.php:840
+#: admin/class-dashboard.php:747 admin/class-settings.php:840
 msgid "Articles"
 msgstr "Articole AI Act"
 
-#: admin/class-dashboard.php:740
+#: admin/class-dashboard.php:748
 msgid "Found via"
 msgstr "Găsit prin"
 
-#: admin/class-dashboard.php:759 includes/class-notice.php:638
+#: admin/class-dashboard.php:767 includes/class-notice.php:638
 msgid "Remove"
 msgstr "Elimină"
 
-#: admin/class-dashboard.php:799
+#: admin/class-dashboard.php:807
 msgid "Scan installed plugins again"
 msgstr "Scanează din nou modulele instalate"
 
-#: admin/class-dashboard.php:806
+#: admin/class-dashboard.php:814
 msgid "Possibly AI"
 msgstr "Posibil IA"
 
-#: admin/class-dashboard.php:807
+#: admin/class-dashboard.php:815
 msgid ""
 "Active plugins the list does not know whose name or description mentions AI."
 " Suggestions only: declare what really is an AI system, ignore the rest."
@@ -575,23 +575,23 @@ msgstr ""
 "menționează IA. Doar sugestii: declară ce este cu adevărat un sistem IA, "
 "ignoră restul."
 
-#: admin/class-dashboard.php:809
+#: admin/class-dashboard.php:817
 msgid "No further candidates among the active plugins."
 msgstr "Niciun alt candidat printre modulele active."
 
-#: admin/class-dashboard.php:813
+#: admin/class-dashboard.php:821
 msgid "Plugin"
 msgstr "Modul"
 
-#: admin/class-dashboard.php:831
+#: admin/class-dashboard.php:839
 msgid "Declare as AI system"
 msgstr "Declară ca sistem IA"
 
-#: admin/class-dashboard.php:841
+#: admin/class-dashboard.php:849
 msgid "Declare another system"
 msgstr "Declară alt sistem"
 
-#: admin/class-dashboard.php:842
+#: admin/class-dashboard.php:850
 msgid ""
 "For tools that are not WordPress plugins: an external service, a script, an "
 "API your theme calls."
@@ -599,19 +599,19 @@ msgstr ""
 "Pentru instrumente care nu sunt module WordPress: un serviciu extern, un "
 "script, un API pe care îl apelează tema ta."
 
-#: admin/class-dashboard.php:846
+#: admin/class-dashboard.php:854
 msgid "Name of the system"
 msgstr "Numele sistemului"
 
-#: admin/class-dashboard.php:852
+#: admin/class-dashboard.php:860
 msgid "Declare"
 msgstr "Declară"
 
-#: admin/class-dashboard.php:902 admin/class-settings.php:875
+#: admin/class-dashboard.php:910 admin/class-settings.php:875
 msgid "AI-written content"
 msgstr "Conținut scris cu IA"
 
-#: admin/class-dashboard.php:905
+#: admin/class-dashboard.php:913
 msgid ""
 "Every post, page and public custom post type carries an AI level for its "
 "text. The level is set in the editor sidebar, in Quick Edit or for many "
@@ -625,15 +625,15 @@ msgstr ""
 "filtrate după nivel, cu aceleași unelte de Editare rapidă și Editare în "
 "masă."
 
-#: admin/class-dashboard.php:916
+#: admin/class-dashboard.php:924
 msgid "Post type"
 msgstr "Tip de articol"
 
-#: admin/class-dashboard.php:917
+#: admin/class-dashboard.php:925
 msgid "Open list"
 msgstr "Deschide lista"
 
-#: admin/class-dashboard.php:939
+#: admin/class-dashboard.php:947
 msgid ""
 "To unmark many posts at once, select them in the list, choose Bulk Edit and "
 "set the AI level to \"No AI used\" or clear it. The note wording, position "
@@ -643,19 +643,19 @@ msgstr ""
 " alege Editare în masă și setează nivelul IA la „Fără IA” sau șterge-l. "
 "Formularea, poziția și stilul notei se află în Setări, Text scris cu IA."
 
-#: admin/class-dashboard.php:941
+#: admin/class-dashboard.php:949
 msgid "Text settings"
 msgstr "Setări text"
 
-#: admin/class-dashboard.php:972
+#: admin/class-dashboard.php:980
 msgid "AI images and media"
 msgstr "Imagini și media IA"
 
-#: admin/class-dashboard.php:977
+#: admin/class-dashboard.php:985
 msgid "Media lists"
 msgstr "Liste media"
 
-#: admin/class-dashboard.php:978
+#: admin/class-dashboard.php:986
 msgid ""
 "The media library list view carries the AI column, the filter and the bulk "
 "actions (label, unlabel, confirm, dismiss, declare as camera photo or human "
@@ -665,29 +665,29 @@ msgstr ""
 " acțiunile în masă (etichetare, eliminarea etichetei, confirmare, "
 "respingere, declarare ca fotografie de aparat foto sau ca lucrare umană)."
 
-#: admin/class-dashboard.php:980 admin/class-dashboard.php:1096
+#: admin/class-dashboard.php:988 admin/class-dashboard.php:1104
 #: admin/class-settings.php:927
 msgid "Labeled as AI"
 msgstr "Etichetate ca IA"
 
-#: admin/class-dashboard.php:981
+#: admin/class-dashboard.php:989
 msgid "Review queue"
 msgstr "Coadă de verificare"
 
-#: admin/class-dashboard.php:982
+#: admin/class-dashboard.php:990
 msgid "Declared as not AI"
 msgstr "Declarate ca nefiind IA"
 
-#: admin/class-dashboard.php:983
+#: admin/class-dashboard.php:991
 msgid "Unlabeled"
 msgstr "Neetichetate"
 
-#: admin/class-dashboard.php:984
+#: admin/class-dashboard.php:992
 msgid "Badge settings"
 msgstr "Setări insignă"
 
 #. translators: %d: number of dismissed files.
-#: admin/class-dashboard.php:991
+#: admin/class-dashboard.php:999
 #, php-format
 msgid ""
 "%d file was dismissed from the review queue and stays unlabeled until you "
@@ -705,15 +705,15 @@ msgstr[2] ""
 "%d de fișiere au fost respinse din coada de verificare și rămân neetichetate"
 " până când decizi altfel."
 
-#: admin/class-dashboard.php:1016
+#: admin/class-dashboard.php:1024
 msgid "TransparAI: Readiness"
 msgstr "TransparAI: Pregătire"
 
-#: admin/class-dashboard.php:1017
+#: admin/class-dashboard.php:1025
 msgid "TransparAI: Numbers"
 msgstr "TransparAI: Cifre"
 
-#: admin/class-dashboard.php:1054
+#: admin/class-dashboard.php:1062
 msgid ""
 "Every check the plugin can perform is done. Keep the answers current when "
 "the site starts or stops using AI."
@@ -721,52 +721,52 @@ msgstr ""
 "Fiecare verificare pe care modulul o poate efectua este finalizată. Menține "
 "răspunsurile la zi când site-ul începe sau încetează să folosească IA."
 
-#: admin/class-dashboard.php:1056
+#: admin/class-dashboard.php:1064
 msgid "Still open"
 msgstr "Încă deschise"
 
-#: admin/class-dashboard.php:1068
+#: admin/class-dashboard.php:1076
 msgid "In force"
 msgstr "În vigoare"
 
-#: admin/class-dashboard.php:1068
+#: admin/class-dashboard.php:1076
 msgid "Next deadline"
 msgstr "Următorul termen"
 
-#: admin/class-dashboard.php:1078
+#: admin/class-dashboard.php:1086
 msgid ""
 "Technical self-check of the plugin state. Not legal advice, no liability."
 msgstr ""
 "Autoverificare tehnică a stării modulului. Nu este consultanță juridică, "
 "fără răspundere."
 
-#: admin/class-dashboard.php:1098
+#: admin/class-dashboard.php:1106
 msgid "Declared human-made"
 msgstr "Declarate ca realizate de om"
 
-#: admin/class-dashboard.php:1099
+#: admin/class-dashboard.php:1107
 msgid "Not scanned yet"
 msgstr "Nescanate încă"
 
 #. translators: 1: scanned files, 2: files in the library.
-#: admin/class-dashboard.php:1119
+#: admin/class-dashboard.php:1127
 #, php-format
 msgid "Library: %1$s of %2$s files scanned."
 msgstr "Bibliotecă: %1$s din %2$s fișiere scanate."
 
 #. translators: %s: human time difference.
-#: admin/class-dashboard.php:1127
+#: admin/class-dashboard.php:1135
 #, php-format
 msgid "Last scan finished %s ago."
 msgstr "Ultima scanare s-a încheiat acum %s."
 
-#: admin/class-dashboard.php:1129
+#: admin/class-dashboard.php:1137
 msgid "No scan has finished yet."
 msgstr "Nicio scanare nu s-a încheiat încă."
 
 #. translators: 1: AI-assisted posts, 2: AI-generated posts, 3: AI-generated
 #. and reviewed posts.
-#: admin/class-dashboard.php:1138
+#: admin/class-dashboard.php:1146
 #, php-format
 msgid ""
 "Texts: %1$s AI-assisted, %2$s AI-generated, %3$s generated and reviewed."
@@ -775,19 +775,19 @@ msgstr ""
 "verificate."
 
 #. translators: 1: systems visitors are told about, 2: inventoried systems.
-#: admin/class-dashboard.php:1151
+#: admin/class-dashboard.php:1159
 #, php-format
 msgid "Systems: %1$s of %2$s shown to visitors."
 msgstr "Sisteme: %1$s din %2$s afișate vizitatorilor."
 
 #. translators: 1: date, 2: human time difference.
-#: admin/class-dashboard.php:1206
+#: admin/class-dashboard.php:1214
 #, php-format
 msgid "since %1$s (%2$s)"
 msgstr "din %1$s (%2$s)"
 
 #. translators: 1: date, 2: human time difference.
-#: admin/class-dashboard.php:1209
+#: admin/class-dashboard.php:1217
 #, php-format
 msgid "%1$s (in %2$s)"
 msgstr "%1$s (în %2$s)"
@@ -796,7 +796,7 @@ msgstr "%1$s (în %2$s)"
 msgid "Media is AI-generated"
 msgstr "Media este generată de AI"
 
-#: admin/class-media-library.php:123 admin/class-media-library.php:478
+#: admin/class-media-library.php:123 admin/class-media-library.php:482
 msgid "no declaration"
 msgstr "fără declarație"
 
@@ -812,7 +812,7 @@ msgstr "lucrare digitală umană (digitalCreation)"
 msgid "Not AI:"
 msgstr "Nu este IA:"
 
-#: admin/class-media-library.php:136 admin/class-media-library.php:749
+#: admin/class-media-library.php:136 admin/class-media-library.php:759
 msgid ""
 "The file metadata could not be updated (file not writable). The label state "
 "in WordPress and the metadata inside the file may differ."
@@ -821,15 +821,15 @@ msgstr ""
 "scris). Starea etichetei în WordPress și metadatele din fișier pot să "
 "difere."
 
-#: admin/class-media-library.php:142 admin/class-media-library.php:728
+#: admin/class-media-library.php:142 admin/class-media-library.php:738
 msgid "Confirm AI label"
 msgstr "Confirmă eticheta AI"
 
-#: admin/class-media-library.php:143 admin/class-media-library.php:729
+#: admin/class-media-library.php:143 admin/class-media-library.php:739
 msgid "Not AI, dismiss"
 msgstr "Nu este IA, respinge"
 
-#: admin/class-media-library.php:148 admin/class-media-library.php:746
+#: admin/class-media-library.php:148 admin/class-media-library.php:756
 msgid "Re-check file metadata"
 msgstr "Reverifică metadatele fișierului"
 
@@ -837,11 +837,11 @@ msgstr "Reverifică metadatele fișierului"
 msgid "Check delivery"
 msgstr "Verifică livrarea"
 
-#: admin/class-media-library.php:163 admin/class-media-library.php:650
+#: admin/class-media-library.php:163 admin/class-media-library.php:660
 msgid "Show file metadata"
 msgstr "Arată metadatele fișierului"
 
-#: admin/class-media-library.php:166 admin/class-media-library.php:743
+#: admin/class-media-library.php:166 admin/class-media-library.php:753
 msgid "AI content"
 msgstr "Conținut IA"
 
@@ -922,25 +922,24 @@ msgid "hint"
 msgstr "sugestie"
 
 #: admin/class-media-library.php:78 admin/class-media-library.php:328
-#: admin/class-media-library.php:369 admin/class-media-library.php:758
+#: admin/class-media-library.php:369 admin/class-media-library.php:768
 #: admin/class-setup.php:113 admin/class-wizard.php:117
 #: includes/class-chatbot.php:357 includes/class-delivery.php:66
 #: includes/class-scanner.php:244 includes/class-scanner.php:320
 msgid "You are not allowed to do that."
 msgstr "Nu ai voie să faci asta."
 
-#: admin/class-media-library.php:333 admin/class-media-library.php:767
+#: admin/class-media-library.php:333 admin/class-media-library.php:777
 #: includes/class-rest.php:243
 msgid "Unknown action."
 msgstr "Acțiune necunoscută."
 
-#: admin/class-media-library.php:374 admin/class-media-library.php:763
+#: admin/class-media-library.php:374 admin/class-media-library.php:773
 #: includes/class-delivery.php:73 includes/class-scanner.php:324
 msgid "Invalid attachment."
 msgstr "Atașament nevalid."
 
-#. translators: %s: IPTC digital source type token.
-#: admin/class-media-library.php:459
+#: admin/class-media-library.php:463
 #, php-format
 msgid ""
 "This attachment is declared as not AI-made (%s). The declaration is written "
@@ -949,7 +948,7 @@ msgstr ""
 "Acest atașament este declarat ca nefiind creat de IA (%s). Declarația este "
 "scrisă în fișierele care nu poartă alt tip de sursă digitală."
 
-#: admin/class-media-library.php:461
+#: admin/class-media-library.php:465
 msgid ""
 "This attachment is labeled as AI-generated, so every file below should carry"
 " the declaration."
@@ -957,7 +956,7 @@ msgstr ""
 "Acest atașament este etichetat ca generat de IA, deci fiecare fișier de mai "
 "jos ar trebui să poarte declarația."
 
-#: admin/class-media-library.php:462
+#: admin/class-media-library.php:466
 msgid ""
 "This attachment is not labeled as AI-generated. Nothing is written into its "
 "files, and no declaration is expected below."
@@ -965,105 +964,105 @@ msgstr ""
 "Acest atașament nu este etichetat ca generat de IA. Nu se scrie nimic în "
 "fișierele lui și nu se așteaptă nicio declarație mai jos."
 
-#: admin/class-dashboard.php:436 admin/class-media-library.php:466
+#: admin/class-dashboard.php:436 admin/class-media-library.php:470
 msgid "Files"
 msgstr "Fișiere"
 
-#: admin/class-media-library.php:469
+#: admin/class-media-library.php:473
 msgid "format cannot carry the declaration"
 msgstr "formatul nu poate purta declarația"
 
-#: admin/class-media-library.php:472
+#: admin/class-media-library.php:476
 msgid "declaration present"
 msgstr "declarație prezentă"
 
-#: admin/class-media-library.php:475
+#: admin/class-media-library.php:479
 msgid "declaration missing"
 msgstr "declarație lipsă"
 
-#: admin/class-media-library.php:487
+#: admin/class-media-library.php:491
 msgid "No readable file found for this attachment."
 msgstr "Nu s-a găsit niciun fișier lizibil pentru acest atașament."
 
-#: admin/class-media-library.php:541
+#: admin/class-media-library.php:551
 msgid "Digital source type in the main file"
 msgstr "Tipul de sursă digitală din fișierul principal"
 
-#: admin/class-media-library.php:543
+#: admin/class-media-library.php:553
 msgid "None declared."
 msgstr "Niciunul declarat."
 
-#: admin/class-media-library.php:551
+#: admin/class-media-library.php:561
 msgid "Detection evidence"
 msgstr "Dovezi de detectare"
 
-#: admin/class-media-library.php:557
+#: admin/class-media-library.php:567
 msgid "History"
 msgstr "Istoric"
 
 #. translators: %s: previous declaration state (ai, detected, human,
 #. dismissed).
-#: admin/class-media-library.php:570
+#: admin/class-media-library.php:580
 #, php-format
 msgid "from %s"
 msgstr "de la %s"
 
-#: admin/class-media-library.php:583
+#: admin/class-media-library.php:593
 msgid "XMP packet of the main file"
 msgstr "Pachetul XMP al fișierului principal"
 
-#: admin/class-media-library.php:585
+#: admin/class-media-library.php:595
 msgid "This file carries no XMP block."
 msgstr "Acest fișier nu conține niciun bloc XMP."
 
-#: admin/class-media-library.php:638 admin/class-media-library.php:804
+#: admin/class-media-library.php:648 admin/class-media-library.php:814
 msgid "AI status: all"
 msgstr "Stare IA: toate"
 
-#: admin/class-media-library.php:639 admin/class-media-library.php:805
+#: admin/class-media-library.php:649 admin/class-media-library.php:815
 msgid "Only AI-labeled"
 msgstr "Doar etichetate ca IA"
 
-#: admin/class-media-library.php:640 admin/class-media-library.php:690
-#: admin/class-media-library.php:770 admin/class-media-library.php:806
+#: admin/class-media-library.php:650 admin/class-media-library.php:700
+#: admin/class-media-library.php:780 admin/class-media-library.php:816
 msgid "Detected, needs review"
 msgstr "Detectate, necesită verificare"
 
-#: admin/class-media-library.php:641 admin/class-media-library.php:808
+#: admin/class-media-library.php:651 admin/class-media-library.php:818
 msgid "Without AI label"
 msgstr "Fără etichetă AI"
 
-#: admin/class-media-library.php:642 admin/class-media-library.php:807
+#: admin/class-media-library.php:652 admin/class-media-library.php:817
 msgid "Declared not AI (camera, human work)"
 msgstr "Declarate ca nefiind IA (aparat foto, lucrare umană)"
 
-#: admin/class-media-library.php:643 admin/class-media-library.php:732
-#: admin/class-media-library.php:895
+#: admin/class-media-library.php:653 admin/class-media-library.php:742
+#: admin/class-media-library.php:905
 msgid "Mark as AI-generated"
 msgstr "Marchează ca generat de AI"
 
-#: admin/class-media-library.php:644 admin/class-media-library.php:725
-#: admin/class-media-library.php:896
+#: admin/class-media-library.php:654 admin/class-media-library.php:735
+#: admin/class-media-library.php:906
 msgid "Remove AI label"
 msgstr "Elimină eticheta IA"
 
-#: admin/class-media-library.php:645
+#: admin/class-media-library.php:655
 msgid "Please select media first."
 msgstr "Te rog să selectezi mai întâi elementul Media."
 
-#: admin/class-media-library.php:646 admin/class-media-library.php:777
+#: admin/class-media-library.php:656 admin/class-media-library.php:787
 msgid "Updating the AI label failed."
 msgstr "Actualizarea etichetei AI a eșuat."
 
-#: admin/class-media-library.php:648
+#: admin/class-media-library.php:658
 msgid "Result"
 msgstr "Rezultat"
 
-#: admin/class-media-library.php:649 admin/class-media-library.php:789
+#: admin/class-media-library.php:659 admin/class-media-library.php:799
 msgid "No AI provenance signals found in the file."
 msgstr "Nu s-au găsit semnale de proveniență IA în fișier."
 
-#: admin/class-media-library.php:651
+#: admin/class-media-library.php:661
 msgid ""
 "The label was set, but the metadata could not be written into the file. "
 "Check the write permissions of the uploads directory."
@@ -1071,13 +1070,13 @@ msgstr ""
 "Eticheta a fost setată, dar metadatele nu au putut fi scrise în fișier. "
 "Verifică permisiunile de scriere ale directorului de încărcări."
 
-#: admin/class-media-library.php:652
+#: admin/class-media-library.php:662
 msgid "Hide file metadata"
 msgstr "Ascunde metadatele fișierului"
 
 #. translators: 1: number of files checked, 2: intact count, 3: stripped
 #. count, 4: count that could not be compared.
-#: admin/class-media-library.php:654
+#: admin/class-media-library.php:664
 #, php-format
 msgid ""
 "%1$d checked: %2$d delivered with the declaration, %3$d without, %4$d not "
@@ -1087,7 +1086,7 @@ msgstr ""
 
 #. translators: 1: processed count, 2: flagged count, 3: queued count, 4:
 #. skipped count.
-#: admin/class-media-library.php:656
+#: admin/class-media-library.php:666
 #, php-format
 msgid ""
 "%1$d scanned, %2$d auto-labeled, %3$d queued for review, %4$d skipped "
@@ -1096,41 +1095,40 @@ msgstr ""
 "%1$d scanate, %2$d etichetate automat, %3$d în coada de așteptare pentru "
 "verificare, %4$d omise (deja decise)."
 
-#: admin/class-media-library.php:657
+#: admin/class-media-library.php:667
 msgid "Scan complete."
 msgstr "Scanarea este finalizată."
 
-#: admin/class-media-library.php:658
+#: admin/class-media-library.php:668
 msgid "Scan request failed. You can restart to continue."
 msgstr ""
 "Cererea pentru scanare a eșuat. Pentru a continua, poți să o repornești."
 
-#: admin/class-media-library.php:669 includes/class-notice.php:305
+#: admin/class-media-library.php:679 includes/class-notice.php:305
 msgid "AI"
 msgstr "AI"
 
-#: admin/class-media-library.php:897
+#: admin/class-media-library.php:907
 msgid "Confirm detected AI label"
 msgstr "Confirmă eticheta AI detectată"
 
-#: admin/class-media-library.php:898
+#: admin/class-media-library.php:908
 msgid "Dismiss detected AI label"
 msgstr "Respinge eticheta IA detectată"
 
-#: admin/class-media-library.php:899
+#: admin/class-media-library.php:909
 msgid "Declare as camera photo (not AI)"
 msgstr "Declară ca fotografie de aparat foto (nu este IA)"
 
-#: admin/class-media-library.php:900
+#: admin/class-media-library.php:910
 msgid "Declare as human work (not AI)"
 msgstr "Declară ca lucrare umană (nu este IA)"
 
-#: admin/class-media-library.php:735 admin/class-media-library.php:901
+#: admin/class-media-library.php:745 admin/class-media-library.php:911
 msgid "Remove \"not AI\" declaration"
 msgstr "Elimină declarația „nu este IA”"
 
-#. translators: %d: number of updated media files.
-#: admin/class-media-library.php:943
+#: admin/class-media-library.php:953
 #, php-format
 msgid "AI label updated for %d media file."
 msgid_plural "AI label updated for %d media files."
@@ -1647,7 +1645,7 @@ msgstr "Textul notificării"
 msgid "This site uses AI systems: %s."
 msgstr "Acest site folosește sisteme IA: %s."
 
-#. translators: %s is the literal placeholder token shown to the user.
+#. translators: %s: names of the visible AI systems.
 #: admin/class-settings.php:643
 #, php-format
 msgid ""
@@ -1991,21 +1989,6 @@ msgstr "Deschide coada de verificare"
 #: admin/class-settings.php:944
 msgid "Print view"
 msgstr "Vizualizare pentru tipărire"
-
-#: admin/class-settings.php:949
-msgid ""
-"The export lists every labeled, declared and pending file with its detection"
-" source, confidence, full history and the person behind each change. The "
-"print view adds a document hash over the facts, the guidance basis and the "
-"stated limitations; the same record is available at /wp-"
-"json/transparai/v1/report."
-msgstr ""
-"Exportul listează fiecare fișier etichetat, declarat și în așteptare, cu "
-"sursa detectării, gradul de certitudine, istoricul complet și persoana din "
-"spatele fiecărei modificări. Vizualizarea pentru tipărire adaugă un hash al "
-"documentului calculat peste fapte, baza de orientare și limitările "
-"declarate; aceeași înregistrare este disponibilă la /wp-"
-"json/transparai/v1/report."
 
 #: admin/class-settings.php:965 admin/class-settings.php:967
 msgid "Scan existing library"
@@ -3039,29 +3022,29 @@ msgstr ""
 "nu poate fi verificat, manifestul nu are hash de date (un manifest de "
 "actualizare)"
 
-#: admin/class-media-library.php:432
+#: admin/class-media-library.php:436
 msgid "not checkable, unknown hash algorithm"
 msgstr "nu poate fi verificat, algoritm de hash necunoscut"
 
-#: admin/class-media-library.php:434
+#: admin/class-media-library.php:438
 msgid "not checked for video and ISO-BMFF containers"
 msgstr "nu se verifică pentru video și containere ISO-BMFF"
 
-#: admin/class-media-library.php:436
+#: admin/class-media-library.php:440
 msgid "not checked, the file is larger than 64 MB"
 msgstr "neverificat, fișierul depășește 64 MB"
 
-#: admin/class-media-library.php:438
+#: admin/class-media-library.php:442
 msgid "not checkable, the manifest could not be read completely"
 msgstr "nu poate fi verificat, manifestul nu a putut fi citit complet"
 
-#: admin/class-media-library.php:483
+#: admin/class-media-library.php:487
 msgid "Content Credentials"
 msgstr "Content Credentials"
 
 #. translators: 1: number of files without Content Credentials, 2: total
 #. number of files.
-#: admin/class-media-library.php:501
+#: admin/class-media-library.php:505
 #, php-format
 msgid ""
 "Content Credentials are present in the original, but %1$d of %2$d files (the"
@@ -3073,7 +3056,7 @@ msgstr ""
 " de sursă digitală pe care acest modul îl scrie în fiecare fișier nu este "
 "afectat."
 
-#: admin/class-media-library.php:508
+#: admin/class-media-library.php:512
 msgid ""
 "The files changed since the last detection scan. Use Re-check to look at "
 "them again."
@@ -3081,35 +3064,35 @@ msgstr ""
 "Fișierele s-au schimbat de la ultima scanare de detectare. Folosește "
 "„Reverifică metadatele fișierului” ca să le examinezi din nou."
 
-#: admin/class-media-library.php:514
+#: admin/class-media-library.php:518
 msgid "Content Credentials (C2PA)"
 msgstr "Content Credentials (C2PA)"
 
-#: admin/class-media-library.php:516
+#: admin/class-media-library.php:520
 msgid "Manifest matches the file bytes:"
 msgstr "Manifestul corespunde octeților fișierului:"
 
-#: admin/class-media-library.php:518
+#: admin/class-media-library.php:522
 msgid "Signer"
 msgstr "Semnatar"
 
-#: admin/class-media-library.php:519
+#: admin/class-media-library.php:523
 msgid "Organisation"
 msgstr "Organizație"
 
-#: admin/class-media-library.php:521
+#: admin/class-media-library.php:525
 msgid "Claim generator"
 msgstr "Generator de declarație"
 
-#: admin/class-media-library.php:522
+#: admin/class-media-library.php:526
 msgid "Action time in the manifest"
 msgstr "Momentul acțiunii în manifest"
 
-#: admin/class-media-library.php:710
+#: admin/class-media-library.php:720
 msgid "The files changed since the last detection scan."
 msgstr "Fișierele s-au schimbat de la ultima scanare de detectare."
 
-#: admin/class-media-library.php:710
+#: admin/class-media-library.php:720
 msgid "changed"
 msgstr "modificat"
 
@@ -3239,30 +3222,29 @@ msgstr ""
 msgid "not checked"
 msgstr "neverificat"
 
-#: admin/class-media-library.php:515
+#: admin/class-media-library.php:519
 msgid "Signature:"
 msgstr "Semnătură:"
 
-#: admin/class-media-library.php:520
+#: admin/class-media-library.php:524
 msgid "Certificate issued by"
 msgstr "Certificat emis de"
 
 #. translators: 1: date and time (UTC), 2: name of the time stamp authority.
-#: admin/class-media-library.php:532
+#: admin/class-media-library.php:536
 #, php-format
 msgid "Time stamp: %1$s UTC by %2$s (on the C2PA time stamp list)"
 msgstr ""
 "Marcă temporală: %1$s UTC de la %2$s (pe lista de mărci temporale C2PA)"
 
-#. translators: 1: date and time (UTC), 2: name of the time stamp authority.
-#: admin/class-media-library.php:532
+#: admin/class-media-library.php:536
 #, php-format
 msgid "Time stamp: %1$s UTC by %2$s (not on the C2PA time stamp list)"
 msgstr ""
 "Marcă temporală: %1$s UTC de la %2$s (nu este pe lista de mărci temporale "
 "C2PA)"
 
-#: admin/class-media-library.php:538
+#: admin/class-media-library.php:542
 msgid ""
 "Checked on your server: the signature, the hashes of every part of the "
 "manifest, the certificate chain against the C2PA trust list and a time "
@@ -3544,7 +3526,6 @@ msgstr "Configurarea ta"
 msgid "Media library: %1$d of %2$d files scanned."
 msgstr "Biblioteca media: %1$d din %2$d fișiere scanate."
 
-#. translators: %s: badge style name.
 #: admin/class-wizard.php:431
 #, php-format
 msgid "Visible badge: on, style \"%s\"."
@@ -3580,7 +3561,7 @@ msgstr ""
 "Panoul de control ține la vedere scorul și pașii rămași. Acest asistent "
 "rămâne disponibil din panoul de control și din setări."
 
-#: admin/class-dashboard.php:503 admin/class-settings.php:943
+#: admin/class-dashboard.php:511 admin/class-settings.php:943
 msgid "Export audit JSON"
 msgstr "Exportă auditul JSON"
 
@@ -3604,7 +3585,7 @@ msgstr ""
 "disponibilă pentru cititoarele de ecran."
 
 #. translators: 1: documented systems, 2: all systems.
-#: admin/class-dashboard.php:720
+#: admin/class-dashboard.php:728
 #, php-format
 msgid ""
 "%1$d of %2$d systems documented. Open the operator details under a system to"
@@ -3617,12 +3598,12 @@ msgstr ""
 " și în exportul JSON."
 
 #. translators: 1: number of filled fields, 2: number of fields.
-#: admin/class-dashboard.php:771
+#: admin/class-dashboard.php:779
 #, php-format
 msgid "Operator details (%1$d of %2$d filled in)"
 msgstr "Detaliile operatorului (%1$d din %2$d completate)"
 
-#: admin/class-dashboard.php:797
+#: admin/class-dashboard.php:805
 msgid "Save visibility and details"
 msgstr "Salvează vizibilitatea și detaliile"
 
@@ -3732,7 +3713,7 @@ msgid ""
 msgstr ""
 "Ce date personale sau de afaceri ajung la sistem și unde sunt prelucrate."
 
-#: admin/class-dashboard.php:621
+#: admin/class-dashboard.php:629
 msgid ""
 "Article 4 applies to every provider and deployer, whatever you answered "
 "above: you take measures that help the people who operate or use AI systems "
@@ -3844,7 +3825,7 @@ msgstr "Reparate"
 msgid "Failed"
 msgstr "Eșuate"
 
-#: admin/class-media-library.php:803
+#: admin/class-media-library.php:813
 msgid "Filter by AI status"
 msgstr "Filtrează după starea IA"
 
@@ -3863,3 +3844,58 @@ msgstr "Cine răspunde în chat?"
 #: admin/class-settings.php:605
 msgid "Where the notice appears"
 msgstr "Unde apare notificarea"
+
+#: admin/class-dashboard.php:440
+msgid "Scope"
+msgstr "Domeniu"
+
+#: admin/class-dashboard.php:443
+msgid "new files only"
+msgstr "numai fișierele noi"
+
+#: admin/class-dashboard.php:444
+msgid "all files"
+msgstr "toate fișierele"
+
+#: admin/class-media-library.php:432
+msgid "not checkable, this kind of hash is only read in JPEG files"
+msgstr ""
+"nu poate fi verificat, acest tip de hash este citit numai în fișierele JPEG"
+
+#: admin/class-media-library.php:434
+msgid ""
+"not checkable, the file consists of several parts and one of them may have "
+"been removed"
+msgstr ""
+"nu poate fi verificat, fișierul este format din mai multe părți și este "
+"posibil ca una dintre ele să fi fost eliminată"
+
+#: admin/class-media-library.php:546
+msgid "Content Credentials stored online"
+msgstr "Content Credentials stocate online"
+
+#: admin/class-media-library.php:547
+msgid ""
+"The file only points to a manifest on another server. This plugin does not "
+"fetch it, and the reference alone does not say whether AI was used."
+msgstr ""
+"Fișierul trimite doar la un manifest de pe alt server. Acest modul nu îl "
+"descarcă, iar trimiterea în sine nu spune dacă a fost folosită AI."
+
+#. translators: Example label. Keep {generator} and {site} unchanged.
+#: admin/class-settings.php:298
+msgid "{generator} prompted by {site}"
+msgstr "{generator}, prompt de la {site}"
+
+#: admin/class-settings.php:949
+msgid ""
+"The export lists every labeled, declared and pending file with its detection"
+" source, confidence, full history and the person behind each change. The "
+"print view is made for filing and shows a checksum that reveals later "
+"changes."
+msgstr ""
+"Exportul listează fiecare fișier etichetat, declarat și în așteptare, cu "
+"sursa detectării, gradul de certitudine, istoricul complet și persoana din "
+"spatele fiecărei modificări. Vizualizarea pentru tipărire este destinată "
+"arhivării și afișează o sumă de control care dezvăluie modificările "
+"ulterioare."

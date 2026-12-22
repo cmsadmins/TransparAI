@@ -2,40 +2,40 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-22T10:13:19+00:00\n"
 "Project-Id-Version: TransparAI: EU AI Act Compliance, AI Disclosure & AI Image Detection 1.1.13\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/transparai\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-10T09:38:07+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: transparai\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: transparai.php
+#: transparai.php:3
 msgid "TransparAI: EU AI Act Compliance, AI Disclosure & AI Image Detection"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: transparai.php
+#: transparai.php:4
 msgid "https://wordpress.org/plugins/transparai/"
 msgstr ""
 
 #. Description of the plugin
-#: transparai.php
+#: transparai.php:5
 msgid "Detect AI images via C2PA and IPTC, disclose AI content and chatbots, track EU AI Act readiness with a score, self-assessment and compliance report."
 msgstr ""
 
 #. Author of the plugin
-#: transparai.php
+#: transparai.php:9
 msgid "Patrick Schlesinger"
 msgstr ""
 
 #. Author URI of the plugin
-#: transparai.php
+#: transparai.php:10
 msgid "https://www.cms-admins.de/"
 msgstr ""
 
@@ -90,12 +90,12 @@ msgid "All AI levels"
 msgstr ""
 
 #: admin/class-content-label.php:315
-#: admin/class-dashboard.php:929
+#: admin/class-dashboard.php:937
 msgid "Any AI involvement"
 msgstr ""
 
 #: admin/class-content-label.php:316
-#: admin/class-dashboard.php:933
+#: admin/class-dashboard.php:941
 #: includes/class-notice.php:151
 msgid "Not classified"
 msgstr ""
@@ -109,8 +109,8 @@ msgid "Remove classification"
 msgstr ""
 
 #: admin/class-dashboard.php:51
-#: admin/class-dashboard.php:465
-#: admin/class-dashboard.php:1074
+#: admin/class-dashboard.php:473
+#: admin/class-dashboard.php:1082
 msgid "Dashboard"
 msgstr ""
 
@@ -119,22 +119,22 @@ msgid "Assessment"
 msgstr ""
 
 #: admin/class-dashboard.php:53
-#: admin/class-dashboard.php:1173
+#: admin/class-dashboard.php:1181
 msgid "AI Systems"
 msgstr ""
 
 #: admin/class-dashboard.php:54
-#: admin/class-dashboard.php:1172
+#: admin/class-dashboard.php:1180
 msgid "AI Content"
 msgstr ""
 
 #: admin/class-dashboard.php:55
-#: admin/class-dashboard.php:1171
+#: admin/class-dashboard.php:1179
 msgid "AI Images"
 msgstr ""
 
 #: admin/class-dashboard.php:60
-#: admin/class-dashboard.php:504
+#: admin/class-dashboard.php:512
 #: admin/class-settings.php:188
 msgid "Settings"
 msgstr ""
@@ -162,9 +162,9 @@ msgstr ""
 
 #: admin/class-dashboard.php:157
 #: admin/class-dashboard.php:212
-#: admin/class-dashboard.php:601
-#: admin/class-dashboard.php:671
-#: admin/class-dashboard.php:864
+#: admin/class-dashboard.php:609
+#: admin/class-dashboard.php:679
+#: admin/class-dashboard.php:872
 msgid "You are not allowed to do this."
 msgstr ""
 
@@ -220,7 +220,7 @@ msgstr ""
 
 #. translators: 1: met checks, 2: total checks.
 #: admin/class-dashboard.php:288
-#: admin/class-dashboard.php:1045
+#: admin/class-dashboard.php:1053
 #, php-format
 msgid "%1$d of %2$d checks done"
 msgstr ""
@@ -231,7 +231,7 @@ msgstr ""
 
 #: admin/class-dashboard.php:298
 #: admin/class-dashboard.php:302
-#: admin/class-dashboard.php:1060
+#: admin/class-dashboard.php:1068
 #: admin/class-wizard.php:457
 msgid "Open"
 msgstr ""
@@ -265,7 +265,7 @@ msgid "Dates per Regulation (EU) 2024/1689, Articles 111 and 113, as amended by 
 msgstr ""
 
 #: admin/class-dashboard.php:371
-#: admin/class-dashboard.php:1160
+#: admin/class-dashboard.php:1168
 #: admin/class-settings.php:891
 msgid "Recent activity"
 msgstr ""
@@ -294,7 +294,7 @@ msgid "By"
 msgstr ""
 
 #: admin/class-dashboard.php:388
-#: admin/class-media-library.php:561
+#: admin/class-media-library.php:571
 msgid "system"
 msgstr ""
 
@@ -315,13 +315,13 @@ msgid "Number"
 msgstr ""
 
 #: admin/class-dashboard.php:435
-#: admin/class-dashboard.php:737
+#: admin/class-dashboard.php:745
 #: admin/class-settings.php:840
 msgid "System"
 msgstr ""
 
 #: admin/class-dashboard.php:436
-#: admin/class-media-library.php:466
+#: admin/class-media-library.php:470
 msgid "Files"
 msgstr ""
 
@@ -337,402 +337,414 @@ msgstr ""
 msgid "Failed"
 msgstr ""
 
-#: admin/class-dashboard.php:469
+#: admin/class-dashboard.php:440
+msgid "Scope"
+msgstr ""
+
+#: admin/class-dashboard.php:443
+msgid "new files only"
+msgstr ""
+
+#: admin/class-dashboard.php:444
+msgid "all files"
+msgstr ""
+
+#: admin/class-dashboard.php:477
 msgid "The first-run setup is not finished yet."
 msgstr ""
 
-#: admin/class-dashboard.php:470
+#: admin/class-dashboard.php:478
 #: admin/class-settings.php:946
 msgid "Open setup"
 msgstr ""
 
-#: admin/class-dashboard.php:479
+#: admin/class-dashboard.php:487
 msgid "At a glance"
 msgstr ""
 
-#: admin/class-dashboard.php:483
-#: admin/class-dashboard.php:1100
+#: admin/class-dashboard.php:491
+#: admin/class-dashboard.php:1108
 msgid "AI-written posts"
 msgstr ""
 
-#: admin/class-dashboard.php:487
+#: admin/class-dashboard.php:495
 msgid "Labeled media"
 msgstr ""
 
-#: admin/class-dashboard.php:491
-#: admin/class-dashboard.php:1097
+#: admin/class-dashboard.php:499
+#: admin/class-dashboard.php:1105
 #: admin/class-settings.php:931
 msgid "Waiting for review"
 msgstr ""
 
-#: admin/class-dashboard.php:495
-#: admin/class-dashboard.php:1101
+#: admin/class-dashboard.php:503
+#: admin/class-dashboard.php:1109
 #: admin/class-settings.php:240
 msgid "AI systems"
 msgstr ""
 
-#: admin/class-dashboard.php:499
-#: admin/class-dashboard.php:526
-#: admin/class-dashboard.php:1075
+#: admin/class-dashboard.php:507
+#: admin/class-dashboard.php:534
+#: admin/class-dashboard.php:1083
 #: admin/class-settings.php:817
 msgid "Self-assessment"
 msgstr ""
 
-#: admin/class-dashboard.php:500
+#: admin/class-dashboard.php:508
 msgid "AI literacy checklist"
 msgstr ""
 
-#: admin/class-dashboard.php:501
-#: admin/class-dashboard.php:660
-#: admin/class-dashboard.php:1076
+#: admin/class-dashboard.php:509
+#: admin/class-dashboard.php:668
+#: admin/class-dashboard.php:1084
 msgid "Compliance report"
 msgstr ""
 
-#: admin/class-dashboard.php:502
+#: admin/class-dashboard.php:510
 #: admin/class-settings.php:942
 msgid "Export audit CSV"
 msgstr ""
 
-#: admin/class-dashboard.php:503
+#: admin/class-dashboard.php:511
 #: admin/class-settings.php:943
 msgid "Export audit JSON"
 msgstr ""
 
-#: admin/class-dashboard.php:529
+#: admin/class-dashboard.php:537
 msgid "Which transparency duties of the EU AI Act apply to a website depends on how it actually uses AI: a site without a chatbot has nothing to disclose about chatbots, a site that publishes AI-written articles does. Answer the six questions with Yes or No as things stand today; the examples under each question show what counts, and if you are unsure, ask the people who produce the content. The result below says for every confirmed use what the AI Act asks and of whom, and which plugin page handles it; complete answers count toward the readiness score and are printed in the compliance report."
 msgstr ""
 
-#: admin/class-dashboard.php:530
+#: admin/class-dashboard.php:538
 msgid "Stored on this site only, nothing is sent anywhere. Come back and update the answers whenever the site starts or stops using AI in one of these ways."
 msgstr ""
 
-#: admin/class-dashboard.php:538
+#: admin/class-dashboard.php:546
 #: admin/class-settings.php:573
 #: admin/class-settings.php:805
 #: admin/class-wizard.php:297
 msgid "Yes"
 msgstr ""
 
-#: admin/class-dashboard.php:539
+#: admin/class-dashboard.php:547
 #: admin/class-settings.php:574
 #: admin/class-settings.php:806
 #: admin/class-wizard.php:298
 msgid "No"
 msgstr ""
 
-#: admin/class-dashboard.php:542
+#: admin/class-dashboard.php:550
 msgid "Save answers"
 msgstr ""
 
 #. translators: 1: name, 2: date.
-#: admin/class-dashboard.php:550
-#: admin/class-dashboard.php:650
+#: admin/class-dashboard.php:558
+#: admin/class-dashboard.php:658
 #, php-format
 msgid "Last saved by %1$s on %2$s."
 msgstr ""
 
-#: admin/class-dashboard.php:551
-#: admin/class-dashboard.php:651
+#: admin/class-dashboard.php:559
+#: admin/class-dashboard.php:659
 msgid "unknown"
 msgstr ""
 
-#: admin/class-dashboard.php:561
-#: admin/class-dashboard.php:587
+#: admin/class-dashboard.php:569
+#: admin/class-dashboard.php:595
 msgid "Your to-do list"
 msgstr ""
 
-#: admin/class-dashboard.php:564
+#: admin/class-dashboard.php:572
 msgid "You answered every question with no. Keep the answers current when the site starts using AI; the Article 4 checklist below still documents your awareness."
 msgstr ""
 
-#: admin/class-dashboard.php:568
+#: admin/class-dashboard.php:576
 msgid "Use of AI"
 msgstr ""
 
-#: admin/class-dashboard.php:569
+#: admin/class-dashboard.php:577
 #: admin/class-settings.php:821
 msgid "What the AI Act says"
 msgstr ""
 
-#: admin/class-dashboard.php:570
+#: admin/class-dashboard.php:578
 msgid "Recommended action"
 msgstr ""
 
-#: admin/class-dashboard.php:583
+#: admin/class-dashboard.php:591
 msgid "Provider is whoever built or trained the AI system, deployer is whoever uses it under their own authority; a website operator is usually the deployer. This overview is a technical aid, not legal advice."
 msgstr ""
 
-#: admin/class-dashboard.php:588
+#: admin/class-dashboard.php:596
 msgid "This overview appears once all six questions are answered and saved. For every use you confirmed it says what the AI Act asks and of whom, and which plugin page handles it."
 msgstr ""
 
-#: admin/class-dashboard.php:620
+#: admin/class-dashboard.php:628
 msgid "AI literacy (Article 4)"
 msgstr ""
 
-#: admin/class-dashboard.php:621
+#: admin/class-dashboard.php:629
 msgid "Article 4 applies to every provider and deployer, whatever you answered above: you take measures that help the people who operate or use AI systems on your behalf understand them, considering their background and the context of use. Since the amendment of July 2026 no particular level of knowledge is required, and the Act prescribes no training or certificate; this checklist records the measures that usually serve as evidence. It counts toward the readiness score and appears in the compliance report with the name and date of the last save."
 msgstr ""
 
 #. translators: 1: done, 2: total.
-#: admin/class-dashboard.php:627
+#: admin/class-dashboard.php:635
 #, php-format
 msgid "%1$d of %2$d done"
 msgstr ""
 
-#: admin/class-dashboard.php:642
+#: admin/class-dashboard.php:650
 msgid "Save checklist"
 msgstr ""
 
-#: admin/class-dashboard.php:658
+#: admin/class-dashboard.php:666
 msgid "Both parts of this screen end up in the compliance report, the document you keep for your records or hand to whoever asks."
 msgstr ""
 
-#: admin/class-dashboard.php:698
+#: admin/class-dashboard.php:706
 #: admin/class-settings.php:614
 #: admin/class-settings.php:836
 msgid "AI systems in use"
 msgstr ""
 
-#: admin/class-dashboard.php:701
+#: admin/class-dashboard.php:709
 msgid "Installed plugins are matched against a list of known AI tools that ships with this plugin; chatbots an AI answers in are included. Nothing is fetched. Tick the systems visitors should be told about; the notice itself is switched on under Settings, AI systems."
 msgstr ""
 
 #. translators: %s: human time difference.
-#: admin/class-dashboard.php:706
+#: admin/class-dashboard.php:714
 #, php-format
 msgid "Last scan %s ago."
 msgstr ""
 
-#: admin/class-dashboard.php:710
+#: admin/class-dashboard.php:718
 msgid "The visitor notice is currently off."
 msgstr ""
 
 #. translators: 1: documented systems, 2: all systems.
-#: admin/class-dashboard.php:720
+#: admin/class-dashboard.php:728
 #, php-format
 msgid "%1$d of %2$d systems documented. Open the operator details under a system to record purpose, provider, model, affected people, human review and the data processed; they go into the audit report and the JSON export."
 msgstr ""
 
-#: admin/class-dashboard.php:732
+#: admin/class-dashboard.php:740
 msgid "No AI system detected or declared yet."
 msgstr ""
 
-#: admin/class-dashboard.php:736
+#: admin/class-dashboard.php:744
 msgid "Visible"
 msgstr ""
 
-#: admin/class-dashboard.php:738
-#: admin/class-dashboard.php:814
-#: admin/class-dashboard.php:826
-#: admin/class-dashboard.php:847
+#: admin/class-dashboard.php:746
+#: admin/class-dashboard.php:822
+#: admin/class-dashboard.php:834
+#: admin/class-dashboard.php:855
 #: admin/class-settings.php:840
 msgid "Category"
 msgstr ""
 
-#: admin/class-dashboard.php:739
+#: admin/class-dashboard.php:747
 #: admin/class-settings.php:840
 msgid "Articles"
 msgstr ""
 
-#: admin/class-dashboard.php:740
+#: admin/class-dashboard.php:748
 msgid "Found via"
 msgstr ""
 
-#: admin/class-dashboard.php:759
+#: admin/class-dashboard.php:767
 #: includes/class-notice.php:638
 msgid "Remove"
 msgstr ""
 
 #. translators: 1: number of filled fields, 2: number of fields.
-#: admin/class-dashboard.php:771
+#: admin/class-dashboard.php:779
 #, php-format
 msgid "Operator details (%1$d of %2$d filled in)"
 msgstr ""
 
-#: admin/class-dashboard.php:797
+#: admin/class-dashboard.php:805
 msgid "Save visibility and details"
 msgstr ""
 
-#: admin/class-dashboard.php:799
+#: admin/class-dashboard.php:807
 msgid "Scan installed plugins again"
 msgstr ""
 
-#: admin/class-dashboard.php:806
+#: admin/class-dashboard.php:814
 msgid "Possibly AI"
 msgstr ""
 
-#: admin/class-dashboard.php:807
+#: admin/class-dashboard.php:815
 msgid "Active plugins the list does not know whose name or description mentions AI. Suggestions only: declare what really is an AI system, ignore the rest."
 msgstr ""
 
-#: admin/class-dashboard.php:809
+#: admin/class-dashboard.php:817
 msgid "No further candidates among the active plugins."
 msgstr ""
 
-#: admin/class-dashboard.php:813
+#: admin/class-dashboard.php:821
 msgid "Plugin"
 msgstr ""
 
-#: admin/class-dashboard.php:831
+#: admin/class-dashboard.php:839
 msgid "Declare as AI system"
 msgstr ""
 
-#: admin/class-dashboard.php:841
+#: admin/class-dashboard.php:849
 msgid "Declare another system"
 msgstr ""
 
-#: admin/class-dashboard.php:842
+#: admin/class-dashboard.php:850
 msgid "For tools that are not WordPress plugins: an external service, a script, an API your theme calls."
 msgstr ""
 
-#: admin/class-dashboard.php:846
+#: admin/class-dashboard.php:854
 msgid "Name of the system"
 msgstr ""
 
-#: admin/class-dashboard.php:852
+#: admin/class-dashboard.php:860
 msgid "Declare"
 msgstr ""
 
-#: admin/class-dashboard.php:902
+#: admin/class-dashboard.php:910
 #: admin/class-settings.php:875
 msgid "AI-written content"
 msgstr ""
 
-#: admin/class-dashboard.php:905
+#: admin/class-dashboard.php:913
 msgid "Every post, page and public custom post type carries an AI level for its text. The level is set in the editor sidebar, in Quick Edit or for many posts at once in Bulk Edit; the lists below are the regular post lists filtered by level, with the same Quick Edit and Bulk Edit tools."
 msgstr ""
 
-#: admin/class-dashboard.php:916
+#: admin/class-dashboard.php:924
 msgid "Post type"
 msgstr ""
 
-#: admin/class-dashboard.php:917
+#: admin/class-dashboard.php:925
 msgid "Open list"
 msgstr ""
 
-#: admin/class-dashboard.php:939
+#: admin/class-dashboard.php:947
 msgid "To unmark many posts at once, select them in the list, choose Bulk Edit and set the AI level to \"No AI used\" or clear it. The note wording, position and style live under Settings, AI-written text."
 msgstr ""
 
-#: admin/class-dashboard.php:941
+#: admin/class-dashboard.php:949
 msgid "Text settings"
 msgstr ""
 
-#: admin/class-dashboard.php:972
+#: admin/class-dashboard.php:980
 msgid "AI images and media"
 msgstr ""
 
-#: admin/class-dashboard.php:977
+#: admin/class-dashboard.php:985
 msgid "Media lists"
 msgstr ""
 
-#: admin/class-dashboard.php:978
+#: admin/class-dashboard.php:986
 msgid "The media library list view carries the AI column, the filter and the bulk actions (label, unlabel, confirm, dismiss, declare as camera photo or human work)."
 msgstr ""
 
-#: admin/class-dashboard.php:980
-#: admin/class-dashboard.php:1096
+#: admin/class-dashboard.php:988
+#: admin/class-dashboard.php:1104
 #: admin/class-settings.php:927
 msgid "Labeled as AI"
 msgstr ""
 
-#: admin/class-dashboard.php:981
+#: admin/class-dashboard.php:989
 msgid "Review queue"
 msgstr ""
 
-#: admin/class-dashboard.php:982
+#: admin/class-dashboard.php:990
 msgid "Declared as not AI"
 msgstr ""
 
-#: admin/class-dashboard.php:983
+#: admin/class-dashboard.php:991
 msgid "Unlabeled"
 msgstr ""
 
-#: admin/class-dashboard.php:984
+#: admin/class-dashboard.php:992
 msgid "Badge settings"
 msgstr ""
 
 #. translators: %d: number of dismissed files.
-#: admin/class-dashboard.php:991
+#: admin/class-dashboard.php:999
 #, php-format
 msgid "%d file was dismissed from the review queue and stays unlabeled until you decide otherwise."
 msgid_plural "%d files were dismissed from the review queue and stay unlabeled until you decide otherwise."
 msgstr[0] ""
 msgstr[1] ""
 
-#: admin/class-dashboard.php:1016
+#: admin/class-dashboard.php:1024
 msgid "TransparAI: Readiness"
 msgstr ""
 
-#: admin/class-dashboard.php:1017
+#: admin/class-dashboard.php:1025
 msgid "TransparAI: Numbers"
 msgstr ""
 
-#: admin/class-dashboard.php:1054
+#: admin/class-dashboard.php:1062
 msgid "Every check the plugin can perform is done. Keep the answers current when the site starts or stops using AI."
 msgstr ""
 
-#: admin/class-dashboard.php:1056
+#: admin/class-dashboard.php:1064
 msgid "Still open"
 msgstr ""
 
-#: admin/class-dashboard.php:1068
+#: admin/class-dashboard.php:1076
 msgid "In force"
 msgstr ""
 
-#: admin/class-dashboard.php:1068
+#: admin/class-dashboard.php:1076
 msgid "Next deadline"
 msgstr ""
 
-#: admin/class-dashboard.php:1078
+#: admin/class-dashboard.php:1086
 msgid "Technical self-check of the plugin state. Not legal advice, no liability."
 msgstr ""
 
-#: admin/class-dashboard.php:1098
+#: admin/class-dashboard.php:1106
 msgid "Declared human-made"
 msgstr ""
 
-#: admin/class-dashboard.php:1099
+#: admin/class-dashboard.php:1107
 msgid "Not scanned yet"
 msgstr ""
 
 #. translators: 1: scanned files, 2: files in the library.
-#: admin/class-dashboard.php:1119
+#: admin/class-dashboard.php:1127
 #, php-format
 msgid "Library: %1$s of %2$s files scanned."
 msgstr ""
 
 #. translators: %s: human time difference.
-#: admin/class-dashboard.php:1127
+#: admin/class-dashboard.php:1135
 #, php-format
 msgid "Last scan finished %s ago."
 msgstr ""
 
-#: admin/class-dashboard.php:1129
+#: admin/class-dashboard.php:1137
 msgid "No scan has finished yet."
 msgstr ""
 
 #. translators: 1: AI-assisted posts, 2: AI-generated posts, 3: AI-generated and reviewed posts.
-#: admin/class-dashboard.php:1138
+#: admin/class-dashboard.php:1146
 #, php-format
 msgid "Texts: %1$s AI-assisted, %2$s AI-generated, %3$s generated and reviewed."
 msgstr ""
 
 #. translators: 1: systems visitors are told about, 2: inventoried systems.
-#: admin/class-dashboard.php:1151
+#: admin/class-dashboard.php:1159
 #, php-format
 msgid "Systems: %1$s of %2$s shown to visitors."
 msgstr ""
 
 #. translators: 1: date, 2: human time difference.
-#: admin/class-dashboard.php:1206
+#: admin/class-dashboard.php:1214
 #, php-format
 msgid "since %1$s (%2$s)"
 msgstr ""
 
 #. translators: 1: date, 2: human time difference.
-#: admin/class-dashboard.php:1209
+#: admin/class-dashboard.php:1217
 #, php-format
 msgid "%1$s (in %2$s)"
 msgstr ""
@@ -748,7 +760,7 @@ msgstr ""
 #: admin/class-media-library.php:78
 #: admin/class-media-library.php:328
 #: admin/class-media-library.php:369
-#: admin/class-media-library.php:758
+#: admin/class-media-library.php:768
 #: admin/class-setup.php:113
 #: admin/class-wizard.php:117
 #: includes/class-chatbot.php:357
@@ -763,7 +775,7 @@ msgid "Media is AI-generated"
 msgstr ""
 
 #: admin/class-media-library.php:123
-#: admin/class-media-library.php:478
+#: admin/class-media-library.php:482
 msgid "no declaration"
 msgstr ""
 
@@ -780,22 +792,22 @@ msgid "Not AI:"
 msgstr ""
 
 #: admin/class-media-library.php:136
-#: admin/class-media-library.php:749
+#: admin/class-media-library.php:759
 msgid "The file metadata could not be updated (file not writable). The label state in WordPress and the metadata inside the file may differ."
 msgstr ""
 
 #: admin/class-media-library.php:142
-#: admin/class-media-library.php:728
+#: admin/class-media-library.php:738
 msgid "Confirm AI label"
 msgstr ""
 
 #: admin/class-media-library.php:143
-#: admin/class-media-library.php:729
+#: admin/class-media-library.php:739
 msgid "Not AI, dismiss"
 msgstr ""
 
 #: admin/class-media-library.php:148
-#: admin/class-media-library.php:746
+#: admin/class-media-library.php:756
 msgid "Re-check file metadata"
 msgstr ""
 
@@ -804,12 +816,12 @@ msgid "Check delivery"
 msgstr ""
 
 #: admin/class-media-library.php:163
-#: admin/class-media-library.php:650
+#: admin/class-media-library.php:660
 msgid "Show file metadata"
 msgstr ""
 
 #: admin/class-media-library.php:166
-#: admin/class-media-library.php:743
+#: admin/class-media-library.php:753
 msgid "AI content"
 msgstr ""
 
@@ -885,13 +897,13 @@ msgid "hint"
 msgstr ""
 
 #: admin/class-media-library.php:333
-#: admin/class-media-library.php:767
+#: admin/class-media-library.php:777
 #: includes/class-rest.php:243
 msgid "Unknown action."
 msgstr ""
 
 #: admin/class-media-library.php:374
-#: admin/class-media-library.php:763
+#: admin/class-media-library.php:773
 #: includes/class-delivery.php:73
 #: includes/class-scanner.php:324
 msgid "Invalid attachment."
@@ -958,268 +970,281 @@ msgid "not checkable, the manifest has no data hash (an update manifest)"
 msgstr ""
 
 #: admin/class-media-library.php:432
-msgid "not checkable, unknown hash algorithm"
+msgid "not checkable, this kind of hash is only read in JPEG files"
 msgstr ""
 
 #: admin/class-media-library.php:434
-msgid "not checked for video and ISO-BMFF containers"
+msgid "not checkable, the file consists of several parts and one of them may have been removed"
 msgstr ""
 
 #: admin/class-media-library.php:436
-msgid "not checked, the file is larger than 64 MB"
+msgid "not checkable, unknown hash algorithm"
 msgstr ""
 
 #: admin/class-media-library.php:438
+msgid "not checked for video and ISO-BMFF containers"
+msgstr ""
+
+#: admin/class-media-library.php:440
+msgid "not checked, the file is larger than 64 MB"
+msgstr ""
+
+#: admin/class-media-library.php:442
 msgid "not checkable, the manifest could not be read completely"
 msgstr ""
 
-#. translators: %s: IPTC digital source type token.
-#: admin/class-media-library.php:459
+#: admin/class-media-library.php:463
 #, php-format
 msgid "This attachment is declared as not AI-made (%s). The declaration is written into files that carry no other digital source type."
 msgstr ""
 
-#: admin/class-media-library.php:461
+#: admin/class-media-library.php:465
 msgid "This attachment is labeled as AI-generated, so every file below should carry the declaration."
 msgstr ""
 
-#: admin/class-media-library.php:462
+#: admin/class-media-library.php:466
 msgid "This attachment is not labeled as AI-generated. Nothing is written into its files, and no declaration is expected below."
 msgstr ""
 
-#: admin/class-media-library.php:469
+#: admin/class-media-library.php:473
 msgid "format cannot carry the declaration"
 msgstr ""
 
-#: admin/class-media-library.php:472
+#: admin/class-media-library.php:476
 msgid "declaration present"
 msgstr ""
 
-#: admin/class-media-library.php:475
+#: admin/class-media-library.php:479
 msgid "declaration missing"
 msgstr ""
 
-#: admin/class-media-library.php:483
+#: admin/class-media-library.php:487
 msgid "Content Credentials"
 msgstr ""
 
-#: admin/class-media-library.php:487
+#: admin/class-media-library.php:491
 msgid "No readable file found for this attachment."
 msgstr ""
 
 #. translators: 1: number of files without Content Credentials, 2: total number of files.
-#: admin/class-media-library.php:501
+#: admin/class-media-library.php:505
 #, php-format
 msgid "Content Credentials are present in the original, but %1$d of %2$d files (the size variants WordPress generates) do not carry the manifest. The digital source type this plugin writes into every file is not affected."
 msgstr ""
 
-#: admin/class-media-library.php:508
+#: admin/class-media-library.php:512
 msgid "The files changed since the last detection scan. Use Re-check to look at them again."
 msgstr ""
 
-#: admin/class-media-library.php:514
+#: admin/class-media-library.php:518
 msgid "Content Credentials (C2PA)"
 msgstr ""
 
-#: admin/class-media-library.php:515
+#: admin/class-media-library.php:519
 msgid "Signature:"
 msgstr ""
 
-#: admin/class-media-library.php:516
+#: admin/class-media-library.php:520
 msgid "Manifest matches the file bytes:"
 msgstr ""
 
-#: admin/class-media-library.php:518
+#: admin/class-media-library.php:522
 msgid "Signer"
 msgstr ""
 
-#: admin/class-media-library.php:519
+#: admin/class-media-library.php:523
 msgid "Organisation"
 msgstr ""
 
-#: admin/class-media-library.php:520
+#: admin/class-media-library.php:524
 msgid "Certificate issued by"
 msgstr ""
 
-#: admin/class-media-library.php:521
+#: admin/class-media-library.php:525
 msgid "Claim generator"
 msgstr ""
 
-#: admin/class-media-library.php:522
+#: admin/class-media-library.php:526
 msgid "Action time in the manifest"
 msgstr ""
 
 #. translators: 1: date and time (UTC), 2: name of the time stamp authority.
-#: admin/class-media-library.php:532
+#: admin/class-media-library.php:536
 #, php-format
 msgid "Time stamp: %1$s UTC by %2$s (on the C2PA time stamp list)"
 msgstr ""
 
-#. translators: 1: date and time (UTC), 2: name of the time stamp authority.
-#: admin/class-media-library.php:532
+#: admin/class-media-library.php:536
 #, php-format
 msgid "Time stamp: %1$s UTC by %2$s (not on the C2PA time stamp list)"
 msgstr ""
 
-#: admin/class-media-library.php:538
+#: admin/class-media-library.php:542
 msgid "Checked on your server: the signature, the hashes of every part of the manifest, the certificate chain against the C2PA trust list and a time stamp. Certificate revocation is not checked."
 msgstr ""
 
-#: admin/class-media-library.php:541
-msgid "Digital source type in the main file"
+#: admin/class-media-library.php:546
+msgid "Content Credentials stored online"
 msgstr ""
 
-#: admin/class-media-library.php:543
-msgid "None declared."
+#: admin/class-media-library.php:547
+msgid "The file only points to a manifest on another server. This plugin does not fetch it, and the reference alone does not say whether AI was used."
 msgstr ""
 
 #: admin/class-media-library.php:551
+msgid "Digital source type in the main file"
+msgstr ""
+
+#: admin/class-media-library.php:553
+msgid "None declared."
+msgstr ""
+
+#: admin/class-media-library.php:561
 msgid "Detection evidence"
 msgstr ""
 
-#: admin/class-media-library.php:557
+#: admin/class-media-library.php:567
 msgid "History"
 msgstr ""
 
 #. translators: %s: previous declaration state (ai, detected, human, dismissed).
-#: admin/class-media-library.php:570
+#: admin/class-media-library.php:580
 #, php-format
 msgid "from %s"
 msgstr ""
 
-#: admin/class-media-library.php:583
+#: admin/class-media-library.php:593
 msgid "XMP packet of the main file"
 msgstr ""
 
-#: admin/class-media-library.php:585
+#: admin/class-media-library.php:595
 msgid "This file carries no XMP block."
 msgstr ""
 
-#: admin/class-media-library.php:638
-#: admin/class-media-library.php:804
+#: admin/class-media-library.php:648
+#: admin/class-media-library.php:814
 msgid "AI status: all"
 msgstr ""
 
-#: admin/class-media-library.php:639
-#: admin/class-media-library.php:805
+#: admin/class-media-library.php:649
+#: admin/class-media-library.php:815
 msgid "Only AI-labeled"
 msgstr ""
 
-#: admin/class-media-library.php:640
-#: admin/class-media-library.php:690
-#: admin/class-media-library.php:770
-#: admin/class-media-library.php:806
+#: admin/class-media-library.php:650
+#: admin/class-media-library.php:700
+#: admin/class-media-library.php:780
+#: admin/class-media-library.php:816
 msgid "Detected, needs review"
 msgstr ""
 
-#: admin/class-media-library.php:641
-#: admin/class-media-library.php:808
+#: admin/class-media-library.php:651
+#: admin/class-media-library.php:818
 msgid "Without AI label"
 msgstr ""
 
-#: admin/class-media-library.php:642
-#: admin/class-media-library.php:807
+#: admin/class-media-library.php:652
+#: admin/class-media-library.php:817
 msgid "Declared not AI (camera, human work)"
 msgstr ""
 
-#: admin/class-media-library.php:643
-#: admin/class-media-library.php:732
-#: admin/class-media-library.php:895
+#: admin/class-media-library.php:653
+#: admin/class-media-library.php:742
+#: admin/class-media-library.php:905
 msgid "Mark as AI-generated"
 msgstr ""
 
-#: admin/class-media-library.php:644
-#: admin/class-media-library.php:725
-#: admin/class-media-library.php:896
+#: admin/class-media-library.php:654
+#: admin/class-media-library.php:735
+#: admin/class-media-library.php:906
 msgid "Remove AI label"
 msgstr ""
 
-#: admin/class-media-library.php:645
+#: admin/class-media-library.php:655
 msgid "Please select media first."
 msgstr ""
 
-#: admin/class-media-library.php:646
-#: admin/class-media-library.php:777
+#: admin/class-media-library.php:656
+#: admin/class-media-library.php:787
 msgid "Updating the AI label failed."
 msgstr ""
 
-#: admin/class-media-library.php:648
+#: admin/class-media-library.php:658
 msgid "Result"
 msgstr ""
 
-#: admin/class-media-library.php:649
-#: admin/class-media-library.php:789
+#: admin/class-media-library.php:659
+#: admin/class-media-library.php:799
 msgid "No AI provenance signals found in the file."
 msgstr ""
 
-#: admin/class-media-library.php:651
+#: admin/class-media-library.php:661
 msgid "The label was set, but the metadata could not be written into the file. Check the write permissions of the uploads directory."
 msgstr ""
 
-#: admin/class-media-library.php:652
+#: admin/class-media-library.php:662
 msgid "Hide file metadata"
 msgstr ""
 
 #. translators: 1: number of files checked, 2: intact count, 3: stripped count, 4: count that could not be compared.
-#: admin/class-media-library.php:654
+#: admin/class-media-library.php:664
 #, php-format
 msgid "%1$d checked: %2$d delivered with the declaration, %3$d without, %4$d not comparable."
 msgstr ""
 
 #. translators: 1: processed count, 2: flagged count, 3: queued count, 4: skipped count.
-#: admin/class-media-library.php:656
+#: admin/class-media-library.php:666
 #, php-format
 msgid "%1$d scanned, %2$d auto-labeled, %3$d queued for review, %4$d skipped (already decided)."
 msgstr ""
 
-#: admin/class-media-library.php:657
+#: admin/class-media-library.php:667
 msgid "Scan complete."
 msgstr ""
 
-#: admin/class-media-library.php:658
+#: admin/class-media-library.php:668
 msgid "Scan request failed. You can restart to continue."
 msgstr ""
 
-#: admin/class-media-library.php:669
+#: admin/class-media-library.php:679
 #: includes/class-notice.php:305
 msgid "AI"
 msgstr ""
 
-#: admin/class-media-library.php:710
+#: admin/class-media-library.php:720
 msgid "The files changed since the last detection scan."
 msgstr ""
 
-#: admin/class-media-library.php:710
+#: admin/class-media-library.php:720
 msgid "changed"
 msgstr ""
 
-#: admin/class-media-library.php:735
-#: admin/class-media-library.php:901
+#: admin/class-media-library.php:745
+#: admin/class-media-library.php:911
 msgid "Remove \"not AI\" declaration"
 msgstr ""
 
-#: admin/class-media-library.php:803
+#: admin/class-media-library.php:813
 msgid "Filter by AI status"
 msgstr ""
 
-#: admin/class-media-library.php:897
+#: admin/class-media-library.php:907
 msgid "Confirm detected AI label"
 msgstr ""
 
-#: admin/class-media-library.php:898
+#: admin/class-media-library.php:908
 msgid "Dismiss detected AI label"
 msgstr ""
 
-#: admin/class-media-library.php:899
+#: admin/class-media-library.php:909
 msgid "Declare as camera photo (not AI)"
 msgstr ""
 
-#: admin/class-media-library.php:900
+#: admin/class-media-library.php:910
 msgid "Declare as human work (not AI)"
 msgstr ""
 
-#. translators: %d: number of updated media files.
-#: admin/class-media-library.php:943
+#: admin/class-media-library.php:953
 #, php-format
 msgid "AI label updated for %d media file."
 msgid_plural "AI label updated for %d media files."
@@ -1341,6 +1366,11 @@ msgstr ""
 #: admin/class-settings.php:295
 #, php-format
 msgid "Placeholders: %1$s (detected or manually set generator) and %2$s (site title), e.g. %3$s. Images without a known generator fall back to the default label."
+msgstr ""
+
+#. translators: Example label. Keep {generator} and {site} unchanged.
+#: admin/class-settings.php:298
+msgid "{generator} prompted by {site}"
 msgstr ""
 
 #: admin/class-settings.php:305
@@ -1778,7 +1808,7 @@ msgstr ""
 msgid "This site uses AI systems: %s."
 msgstr ""
 
-#. translators: %s is the literal placeholder token shown to the user.
+#. translators: %s: names of the visible AI systems.
 #: admin/class-settings.php:643
 #, php-format
 msgid "Leave empty for the translated default. %s is replaced with the names of the visible systems."
@@ -2053,7 +2083,7 @@ msgid "Print view"
 msgstr ""
 
 #: admin/class-settings.php:949
-msgid "The export lists every labeled, declared and pending file with its detection source, confidence, full history and the person behind each change. The print view adds a document hash over the facts, the guidance basis and the stated limitations; the same record is available at /wp-json/transparai/v1/report."
+msgid "The export lists every labeled, declared and pending file with its detection source, confidence, full history and the person behind each change. The print view is made for filing and shows a checksum that reveals later changes."
 msgstr ""
 
 #: admin/class-settings.php:965
@@ -2265,7 +2295,6 @@ msgstr ""
 msgid "Media library: %1$d of %2$d files scanned."
 msgstr ""
 
-#. translators: %s: badge style name.
 #: admin/class-wizard.php:431
 #, php-format
 msgid "Visible badge: on, style \"%s\"."

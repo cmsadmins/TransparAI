@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased
+
+- Uploads processed in the browser (WordPress 7.1+, Chromium): the sizes made by the browser reach the
+  attachment only with the metadata save that ends the upload, after the filters the writer uses. They
+  stayed without a declaration until the hourly sweep. The files are now checked once more when the
+  metadata is stored; the e2e gate runs the whole REST sequence for JPEG, PNG, WebP and AVIF.
+- Content Credentials: the general box hash (`c2pa.hash.boxes`) is verified for JPEG files. Every box of
+  the file has to be listed in order, and only the Exif or XMP segment may be left out of the hash.
+- Content Credentials: a file whose total hash fails but whose manifest lists several parts
+  (`c2pa.hash.multi-asset`) is reported as not checkable instead of changed.
+- File inspector: shows the address of a manifest that is only stored online (`dcterms:provenance`). It is
+  not fetched and does not count as evidence of AI.
+- PHP 8.5 and 8.6: no more deprecation notices (`imagedestroy()`, a class constant called `NAMESPACE`).
+  `TransparAI_REST::NAMESPACE` is now `TransparAI_REST::ROUTE_NAMESPACE`. CI covers PHP 8.6.
+- Activity log names the scan scope in words, the export section is shorter, the example label can be
+  translated. Tested with WordPress 7.2.
+
 ## 1.1.13 (2026-11-10)
 
 - EU AI Act: timeline per Regulation (EU) 2026/1744 (Articles 111(4) and 113 as amended): 2 December 2026

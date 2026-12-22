@@ -13,19 +13,19 @@ msgstr ""
 "X-Domain: transparai\n"
 
 #. Plugin Name of the plugin
-#: transparai.php
+#: transparai.php:3
 msgid "TransparAI: EU AI Act Compliance, AI Disclosure & AI Image Detection"
 msgstr ""
 "TransparAI: tekoälyasetus (EU AI Act), tekoälymerkintä & tekoälykuvien "
 "tunnistus"
 
 #. Plugin URI of the plugin
-#: transparai.php
+#: transparai.php:4
 msgid "https://wordpress.org/plugins/transparai/"
 msgstr "https://wordpress.org/plugins/transparai/"
 
 #. Description of the plugin
-#: transparai.php
+#: transparai.php:5
 msgid ""
 "Detect AI images via C2PA and IPTC, disclose AI content and chatbots, track "
 "EU AI Act readiness with a score, self-assessment and compliance report."
@@ -34,12 +34,12 @@ msgstr ""
 "seuraa EU AI Act -valmiutta pisteillä, itsearvioinnilla ja raportilla."
 
 #. Author of the plugin
-#: transparai.php
+#: transparai.php:9
 msgid "Patrick Schlesinger"
 msgstr "Patrick Schlesinger"
 
 #. Author URI of the plugin
-#: transparai.php
+#: transparai.php:10
 msgid "https://www.cms-admins.de/"
 msgstr "https://www.cms-admins.de/"
 
@@ -100,11 +100,11 @@ msgstr "muuttunut tarkistuksen jälkeen"
 msgid "All AI levels"
 msgstr "Kaikki tekoälytasot"
 
-#: admin/class-content-label.php:315 admin/class-dashboard.php:929
+#: admin/class-content-label.php:315 admin/class-dashboard.php:937
 msgid "Any AI involvement"
 msgstr "Tekoäly mukana jollain tavalla"
 
-#: admin/class-content-label.php:316 admin/class-dashboard.php:933
+#: admin/class-content-label.php:316 admin/class-dashboard.php:941
 #: includes/class-notice.php:151
 msgid "Not classified"
 msgstr "Ei luokiteltu"
@@ -117,8 +117,8 @@ msgstr "&mdash; Ei muutosta &mdash;"
 msgid "Remove classification"
 msgstr "Poista luokitus"
 
-#: admin/class-dashboard.php:51 admin/class-dashboard.php:465
-#: admin/class-dashboard.php:1074
+#: admin/class-dashboard.php:51 admin/class-dashboard.php:473
+#: admin/class-dashboard.php:1082
 msgid "Dashboard"
 msgstr "Ohjausnäkymä"
 
@@ -126,19 +126,19 @@ msgstr "Ohjausnäkymä"
 msgid "Assessment"
 msgstr "Itsearviointi"
 
-#: admin/class-dashboard.php:53 admin/class-dashboard.php:1173
+#: admin/class-dashboard.php:53 admin/class-dashboard.php:1181
 msgid "AI Systems"
 msgstr "Tekoälyjärjestelmät"
 
-#: admin/class-dashboard.php:54 admin/class-dashboard.php:1172
+#: admin/class-dashboard.php:54 admin/class-dashboard.php:1180
 msgid "AI Content"
 msgstr "Tekoälysisältö"
 
-#: admin/class-dashboard.php:55 admin/class-dashboard.php:1171
+#: admin/class-dashboard.php:55 admin/class-dashboard.php:1179
 msgid "AI Images"
 msgstr "Tekoälykuvat"
 
-#: admin/class-dashboard.php:60 admin/class-dashboard.php:504
+#: admin/class-dashboard.php:60 admin/class-dashboard.php:512
 #: admin/class-settings.php:188
 msgid "Settings"
 msgstr "Asetukset"
@@ -181,8 +181,8 @@ msgid "Not legal advice, no liability"
 msgstr "Ei oikeudellista neuvontaa, ei vastuuta"
 
 #: admin/class-dashboard.php:157 admin/class-dashboard.php:212
-#: admin/class-dashboard.php:601 admin/class-dashboard.php:671
-#: admin/class-dashboard.php:864
+#: admin/class-dashboard.php:609 admin/class-dashboard.php:679
+#: admin/class-dashboard.php:872
 msgid "You are not allowed to do this."
 msgstr "Sinulla ei ole oikeutta tehdä tätä."
 
@@ -253,7 +253,7 @@ msgid "Readiness score"
 msgstr "Valmiuspisteet"
 
 #. translators: 1: met checks, 2: total checks.
-#: admin/class-dashboard.php:288 admin/class-dashboard.php:1045
+#: admin/class-dashboard.php:288 admin/class-dashboard.php:1053
 #, php-format
 msgid "%1$d of %2$d checks done"
 msgstr "%1$d/%2$d tarkistusta tehty"
@@ -267,7 +267,7 @@ msgstr ""
 "tilastaan. Kyseessä on tekninen itsetarkistus, ei oikeudellinen arvio."
 
 #: admin/class-dashboard.php:298 admin/class-dashboard.php:302
-#: admin/class-dashboard.php:1060 admin/class-wizard.php:457
+#: admin/class-dashboard.php:1068 admin/class-wizard.php:457
 msgid "Open"
 msgstr "Avoinna"
 
@@ -293,7 +293,7 @@ msgstr "voimassa jo %s"
 msgid "in %s"
 msgstr "%s kuluttua"
 
-#: admin/class-dashboard.php:371 admin/class-dashboard.php:1160
+#: admin/class-dashboard.php:371 admin/class-dashboard.php:1168
 #: admin/class-settings.php:891
 msgid "Recent activity"
 msgstr "Viimeaikainen toiminta"
@@ -322,59 +322,59 @@ msgstr "Tiedot"
 msgid "By"
 msgstr "Tekijä"
 
-#: admin/class-dashboard.php:388 admin/class-media-library.php:561
+#: admin/class-dashboard.php:388 admin/class-media-library.php:571
 msgid "system"
 msgstr "järjestelmä"
 
-#: admin/class-dashboard.php:469
+#: admin/class-dashboard.php:477
 msgid "The first-run setup is not finished yet."
 msgstr "Käyttöönotto on vielä kesken."
 
-#: admin/class-dashboard.php:470 admin/class-settings.php:946
+#: admin/class-dashboard.php:478 admin/class-settings.php:946
 msgid "Open setup"
 msgstr "Avaa käyttöönotto"
 
-#: admin/class-dashboard.php:479
+#: admin/class-dashboard.php:487
 msgid "At a glance"
 msgstr "Yhdellä silmäyksellä"
 
-#: admin/class-dashboard.php:483 admin/class-dashboard.php:1100
+#: admin/class-dashboard.php:491 admin/class-dashboard.php:1108
 msgid "AI-written posts"
 msgstr "Tekoälyn kirjoittamat artikkelit"
 
-#: admin/class-dashboard.php:487
+#: admin/class-dashboard.php:495
 msgid "Labeled media"
 msgstr "Merkityt mediatiedostot"
 
-#: admin/class-dashboard.php:491 admin/class-dashboard.php:1097
+#: admin/class-dashboard.php:499 admin/class-dashboard.php:1105
 #: admin/class-settings.php:931
 msgid "Waiting for review"
 msgstr "Odottaa tarkistusta"
 
-#: admin/class-dashboard.php:495 admin/class-dashboard.php:1101
+#: admin/class-dashboard.php:503 admin/class-dashboard.php:1109
 #: admin/class-settings.php:240
 msgid "AI systems"
 msgstr "Tekoälyjärjestelmät"
 
-#: admin/class-dashboard.php:499 admin/class-dashboard.php:526
-#: admin/class-dashboard.php:1075 admin/class-settings.php:817
+#: admin/class-dashboard.php:507 admin/class-dashboard.php:534
+#: admin/class-dashboard.php:1083 admin/class-settings.php:817
 msgid "Self-assessment"
 msgstr "Itsearviointi"
 
-#: admin/class-dashboard.php:500
+#: admin/class-dashboard.php:508
 msgid "AI literacy checklist"
 msgstr "Tekoälylukutaidon tarkistuslista"
 
-#: admin/class-dashboard.php:501 admin/class-dashboard.php:660
-#: admin/class-dashboard.php:1076
+#: admin/class-dashboard.php:509 admin/class-dashboard.php:668
+#: admin/class-dashboard.php:1084
 msgid "Compliance report"
 msgstr "Vaatimustenmukaisuusraportti"
 
-#: admin/class-dashboard.php:502 admin/class-settings.php:942
+#: admin/class-dashboard.php:510 admin/class-settings.php:942
 msgid "Export audit CSV"
 msgstr "Vie CSV-tarkastusluettelo"
 
-#: admin/class-dashboard.php:529
+#: admin/class-dashboard.php:537
 msgid ""
 "Which transparency duties of the EU AI Act apply to a website depends on how"
 " it actually uses AI: a site without a chatbot has nothing to disclose about"
@@ -396,7 +396,7 @@ msgstr ""
 "hoitaa asian; valmiit vastaukset vaikuttavat valmiuspisteisiin ja tulostuvat"
 " vaatimustenmukaisuusraporttiin."
 
-#: admin/class-dashboard.php:530
+#: admin/class-dashboard.php:538
 msgid ""
 "Stored on this site only, nothing is sent anywhere. Come back and update the"
 " answers whenever the site starts or stops using AI in one of these ways."
@@ -405,35 +405,35 @@ msgstr ""
 "päivittämään vastaukset aina, kun sivusto alkaa tai lakkaa käyttämästä "
 "tekoälyä jollain näistä tavoista."
 
-#: admin/class-dashboard.php:538 admin/class-settings.php:573
+#: admin/class-dashboard.php:546 admin/class-settings.php:573
 #: admin/class-settings.php:805 admin/class-wizard.php:297
 msgid "Yes"
 msgstr "Kyllä"
 
-#: admin/class-dashboard.php:539 admin/class-settings.php:574
+#: admin/class-dashboard.php:547 admin/class-settings.php:574
 #: admin/class-settings.php:806 admin/class-wizard.php:298
 msgid "No"
 msgstr "Ei"
 
-#: admin/class-dashboard.php:542
+#: admin/class-dashboard.php:550
 msgid "Save answers"
 msgstr "Tallenna vastaukset"
 
 #. translators: 1: name, 2: date.
-#: admin/class-dashboard.php:550 admin/class-dashboard.php:650
+#: admin/class-dashboard.php:558 admin/class-dashboard.php:658
 #, php-format
 msgid "Last saved by %1$s on %2$s."
 msgstr "Viimeksi tallentanut %1$s %2$s."
 
-#: admin/class-dashboard.php:551 admin/class-dashboard.php:651
+#: admin/class-dashboard.php:559 admin/class-dashboard.php:659
 msgid "unknown"
 msgstr "tuntematon"
 
-#: admin/class-dashboard.php:561 admin/class-dashboard.php:587
+#: admin/class-dashboard.php:569 admin/class-dashboard.php:595
 msgid "Your to-do list"
 msgstr "Tehtävälistasi"
 
-#: admin/class-dashboard.php:564
+#: admin/class-dashboard.php:572
 msgid ""
 "You answered every question with no. Keep the answers current when the site "
 "starts using AI; the Article 4 checklist below still documents your "
@@ -443,19 +443,19 @@ msgstr ""
 " alkaa käyttää tekoälyä; alla oleva 4 artiklan tarkistuslista dokumentoi "
 "silti tietoisuutesi."
 
-#: admin/class-dashboard.php:568
+#: admin/class-dashboard.php:576
 msgid "Use of AI"
 msgstr "Tekoälyn käyttö"
 
-#: admin/class-dashboard.php:569 admin/class-settings.php:821
+#: admin/class-dashboard.php:577 admin/class-settings.php:821
 msgid "What the AI Act says"
 msgstr "Mitä tekoälyasetus sanoo"
 
-#: admin/class-dashboard.php:570
+#: admin/class-dashboard.php:578
 msgid "Recommended action"
 msgstr "Suositeltu toimenpide"
 
-#: admin/class-dashboard.php:583
+#: admin/class-dashboard.php:591
 msgid ""
 "Provider is whoever built or trained the AI system, deployer is whoever uses"
 " it under their own authority; a website operator is usually the deployer. "
@@ -466,7 +466,7 @@ msgstr ""
 "ylläpitäjä on yleensä käyttöönottaja. Tämä yhteenveto on tekninen apuväline,"
 " ei oikeudellista neuvontaa."
 
-#: admin/class-dashboard.php:588
+#: admin/class-dashboard.php:596
 msgid ""
 "This overview appears once all six questions are answered and saved. For "
 "every use you confirmed it says what the AI Act asks and of whom, and which "
@@ -477,21 +477,21 @@ msgstr ""
 "mitä tekoälyasetus edellyttää ja keneltä, ja mikä lisäosan sivu hoitaa "
 "asian."
 
-#: admin/class-dashboard.php:620
+#: admin/class-dashboard.php:628
 msgid "AI literacy (Article 4)"
 msgstr "Tekoälylukutaito (4 artikla)"
 
 #. translators: 1: done, 2: total.
-#: admin/class-dashboard.php:627
+#: admin/class-dashboard.php:635
 #, php-format
 msgid "%1$d of %2$d done"
 msgstr "%1$d/%2$d tehty"
 
-#: admin/class-dashboard.php:642
+#: admin/class-dashboard.php:650
 msgid "Save checklist"
 msgstr "Tallenna tarkistuslista"
 
-#: admin/class-dashboard.php:658
+#: admin/class-dashboard.php:666
 msgid ""
 "Both parts of this screen end up in the compliance report, the document you "
 "keep for your records or hand to whoever asks."
@@ -499,12 +499,12 @@ msgstr ""
 "Tämän näkymän molemmat osat päätyvät vaatimustenmukaisuusraporttiin, siihen "
 "dokumenttiin, jonka säilytät arkistossasi tai annat sitä pyytävälle."
 
-#: admin/class-dashboard.php:698 admin/class-settings.php:614
+#: admin/class-dashboard.php:706 admin/class-settings.php:614
 #: admin/class-settings.php:836
 msgid "AI systems in use"
 msgstr "Käytössä olevat tekoälyjärjestelmät"
 
-#: admin/class-dashboard.php:701
+#: admin/class-dashboard.php:709
 msgid ""
 "Installed plugins are matched against a list of known AI tools that ships "
 "with this plugin; chatbots an AI answers in are included. Nothing is "
@@ -518,55 +518,55 @@ msgstr ""
 "Tekoälyjärjestelmät."
 
 #. translators: %s: human time difference.
-#: admin/class-dashboard.php:706
+#: admin/class-dashboard.php:714
 #, php-format
 msgid "Last scan %s ago."
 msgstr "Viimeisin skannaus %s sitten."
 
-#: admin/class-dashboard.php:710
+#: admin/class-dashboard.php:718
 msgid "The visitor notice is currently off."
 msgstr "Kävijöille näytettävä huomautus on tällä hetkellä pois päältä."
 
-#: admin/class-dashboard.php:732
+#: admin/class-dashboard.php:740
 msgid "No AI system detected or declared yet."
 msgstr "Yhtään tekoälyjärjestelmää ei ole vielä tunnistettu eikä ilmoitettu."
 
-#: admin/class-dashboard.php:736
+#: admin/class-dashboard.php:744
 msgid "Visible"
 msgstr "Näkyvissä"
 
-#: admin/class-dashboard.php:435 admin/class-dashboard.php:737
+#: admin/class-dashboard.php:435 admin/class-dashboard.php:745
 #: admin/class-settings.php:840
 msgid "System"
 msgstr "Järjestelmä"
 
-#: admin/class-dashboard.php:738 admin/class-dashboard.php:814
-#: admin/class-dashboard.php:826 admin/class-dashboard.php:847
+#: admin/class-dashboard.php:746 admin/class-dashboard.php:822
+#: admin/class-dashboard.php:834 admin/class-dashboard.php:855
 #: admin/class-settings.php:840
 msgid "Category"
 msgstr "Luokka"
 
-#: admin/class-dashboard.php:739 admin/class-settings.php:840
+#: admin/class-dashboard.php:747 admin/class-settings.php:840
 msgid "Articles"
 msgstr "Artiklat"
 
-#: admin/class-dashboard.php:740
+#: admin/class-dashboard.php:748
 msgid "Found via"
 msgstr "Löytötapa"
 
-#: admin/class-dashboard.php:759 includes/class-notice.php:638
+#: admin/class-dashboard.php:767 includes/class-notice.php:638
 msgid "Remove"
 msgstr "Poista"
 
-#: admin/class-dashboard.php:799
+#: admin/class-dashboard.php:807
 msgid "Scan installed plugins again"
 msgstr "Skannaa asennetut lisäosat uudelleen"
 
-#: admin/class-dashboard.php:806
+#: admin/class-dashboard.php:814
 msgid "Possibly AI"
 msgstr "Mahdollisesti tekoälyä"
 
-#: admin/class-dashboard.php:807
+#: admin/class-dashboard.php:815
 msgid ""
 "Active plugins the list does not know whose name or description mentions AI."
 " Suggestions only: declare what really is an AI system, ignore the rest."
@@ -575,23 +575,23 @@ msgstr ""
 "mainitsee tekoälyn. Pelkkiä ehdotuksia: ilmoita se, mikä todella on "
 "tekoälyjärjestelmä, ja jätä muut huomiotta."
 
-#: admin/class-dashboard.php:809
+#: admin/class-dashboard.php:817
 msgid "No further candidates among the active plugins."
 msgstr "Käytössä olevien lisäosien joukossa ei ole muita ehdokkaita."
 
-#: admin/class-dashboard.php:813
+#: admin/class-dashboard.php:821
 msgid "Plugin"
 msgstr "Lisäosa"
 
-#: admin/class-dashboard.php:831
+#: admin/class-dashboard.php:839
 msgid "Declare as AI system"
 msgstr "Ilmoita tekoälyjärjestelmäksi"
 
-#: admin/class-dashboard.php:841
+#: admin/class-dashboard.php:849
 msgid "Declare another system"
 msgstr "Ilmoita toinen järjestelmä"
 
-#: admin/class-dashboard.php:842
+#: admin/class-dashboard.php:850
 msgid ""
 "For tools that are not WordPress plugins: an external service, a script, an "
 "API your theme calls."
@@ -599,19 +599,19 @@ msgstr ""
 "Työkaluille, jotka eivät ole WordPress-lisäosia: ulkoinen palvelu, skripti "
 "tai teemasi kutsuma API."
 
-#: admin/class-dashboard.php:846
+#: admin/class-dashboard.php:854
 msgid "Name of the system"
 msgstr "Järjestelmän nimi"
 
-#: admin/class-dashboard.php:852
+#: admin/class-dashboard.php:860
 msgid "Declare"
 msgstr "Ilmoita"
 
-#: admin/class-dashboard.php:902 admin/class-settings.php:875
+#: admin/class-dashboard.php:910 admin/class-settings.php:875
 msgid "AI-written content"
 msgstr "Tekoälyn kirjoittama sisältö"
 
-#: admin/class-dashboard.php:905
+#: admin/class-dashboard.php:913
 msgid ""
 "Every post, page and public custom post type carries an AI level for its "
 "text. The level is set in the editor sidebar, in Quick Edit or for many "
@@ -624,15 +624,15 @@ msgstr ""
 " olevat listat ovat tavallisia artikkelilistoja tason mukaan suodatettuina, "
 "samoilla pikamuokkaus- ja massamuokkaustyökaluilla."
 
-#: admin/class-dashboard.php:916
+#: admin/class-dashboard.php:924
 msgid "Post type"
 msgstr "Sisältötyyppi"
 
-#: admin/class-dashboard.php:917
+#: admin/class-dashboard.php:925
 msgid "Open list"
 msgstr "Avaa lista"
 
-#: admin/class-dashboard.php:939
+#: admin/class-dashboard.php:947
 msgid ""
 "To unmark many posts at once, select them in the list, choose Bulk Edit and "
 "set the AI level to \"No AI used\" or clear it. The note wording, position "
@@ -643,19 +643,19 @@ msgstr ""
 "tyhjennä se. Huomautuksen sanamuoto, sijainti ja tyyli ovat kohdassa "
 "Asetukset, Tekoälyn kirjoittama teksti."
 
-#: admin/class-dashboard.php:941
+#: admin/class-dashboard.php:949
 msgid "Text settings"
 msgstr "Tekstiasetukset"
 
-#: admin/class-dashboard.php:972
+#: admin/class-dashboard.php:980
 msgid "AI images and media"
 msgstr "Tekoälykuvat ja -media"
 
-#: admin/class-dashboard.php:977
+#: admin/class-dashboard.php:985
 msgid "Media lists"
 msgstr "Medialistat"
 
-#: admin/class-dashboard.php:978
+#: admin/class-dashboard.php:986
 msgid ""
 "The media library list view carries the AI column, the filter and the bulk "
 "actions (label, unlabel, confirm, dismiss, declare as camera photo or human "
@@ -665,29 +665,29 @@ msgstr ""
 " (merkitse, poista merkintä, vahvista, hylkää, ilmoita kameravalokuvaksi tai"
 " ihmisen työksi)."
 
-#: admin/class-dashboard.php:980 admin/class-dashboard.php:1096
+#: admin/class-dashboard.php:988 admin/class-dashboard.php:1104
 #: admin/class-settings.php:927
 msgid "Labeled as AI"
 msgstr "Merkitty tekoälyksi"
 
-#: admin/class-dashboard.php:981
+#: admin/class-dashboard.php:989
 msgid "Review queue"
 msgstr "Tarkistusjono"
 
-#: admin/class-dashboard.php:982
+#: admin/class-dashboard.php:990
 msgid "Declared as not AI"
 msgstr "Ilmoitettu ei-tekoälyksi"
 
-#: admin/class-dashboard.php:983
+#: admin/class-dashboard.php:991
 msgid "Unlabeled"
 msgstr "Ei merkintää"
 
-#: admin/class-dashboard.php:984
+#: admin/class-dashboard.php:992
 msgid "Badge settings"
 msgstr "Merkin asetukset"
 
 #. translators: %d: number of dismissed files.
-#: admin/class-dashboard.php:991
+#: admin/class-dashboard.php:999
 #, php-format
 msgid ""
 "%d file was dismissed from the review queue and stays unlabeled until you "
@@ -702,15 +702,15 @@ msgstr[1] ""
 "%d tiedostoa hylättiin tarkistusjonosta, ja ne pysyvät merkitsemättöminä, "
 "kunnes päätät toisin."
 
-#: admin/class-dashboard.php:1016
+#: admin/class-dashboard.php:1024
 msgid "TransparAI: Readiness"
 msgstr "TransparAI: valmius"
 
-#: admin/class-dashboard.php:1017
+#: admin/class-dashboard.php:1025
 msgid "TransparAI: Numbers"
 msgstr "TransparAI: luvut"
 
-#: admin/class-dashboard.php:1054
+#: admin/class-dashboard.php:1062
 msgid ""
 "Every check the plugin can perform is done. Keep the answers current when "
 "the site starts or stops using AI."
@@ -718,52 +718,52 @@ msgstr ""
 "Jokainen tarkistus, jonka lisäosa voi tehdä, on tehty. Pidä vastaukset ajan "
 "tasalla, kun sivusto alkaa tai lakkaa käyttämästä tekoälyä."
 
-#: admin/class-dashboard.php:1056
+#: admin/class-dashboard.php:1064
 msgid "Still open"
 msgstr "Vielä avoinna"
 
-#: admin/class-dashboard.php:1068
+#: admin/class-dashboard.php:1076
 msgid "In force"
 msgstr "Voimassa"
 
-#: admin/class-dashboard.php:1068
+#: admin/class-dashboard.php:1076
 msgid "Next deadline"
 msgstr "Seuraava määräaika"
 
-#: admin/class-dashboard.php:1078
+#: admin/class-dashboard.php:1086
 msgid ""
 "Technical self-check of the plugin state. Not legal advice, no liability."
 msgstr ""
 "Lisäosan tilan tekninen itsetarkistus. Ei oikeudellista neuvontaa, ei "
 "vastuuta."
 
-#: admin/class-dashboard.php:1098
+#: admin/class-dashboard.php:1106
 msgid "Declared human-made"
 msgstr "Ilmoitettu ihmisen tekemäksi"
 
-#: admin/class-dashboard.php:1099
+#: admin/class-dashboard.php:1107
 msgid "Not scanned yet"
 msgstr "Ei vielä skannattu"
 
 #. translators: 1: scanned files, 2: files in the library.
-#: admin/class-dashboard.php:1119
+#: admin/class-dashboard.php:1127
 #, php-format
 msgid "Library: %1$s of %2$s files scanned."
 msgstr "Kirjasto: %1$s/%2$s tiedostoa skannattu."
 
 #. translators: %s: human time difference.
-#: admin/class-dashboard.php:1127
+#: admin/class-dashboard.php:1135
 #, php-format
 msgid "Last scan finished %s ago."
 msgstr "Viimeisin skannaus valmistui %s sitten."
 
-#: admin/class-dashboard.php:1129
+#: admin/class-dashboard.php:1137
 msgid "No scan has finished yet."
 msgstr "Yhtään skannausta ei ole vielä saatu valmiiksi."
 
 #. translators: 1: AI-assisted posts, 2: AI-generated posts, 3: AI-generated
 #. and reviewed posts.
-#: admin/class-dashboard.php:1138
+#: admin/class-dashboard.php:1146
 #, php-format
 msgid ""
 "Texts: %1$s AI-assisted, %2$s AI-generated, %3$s generated and reviewed."
@@ -772,19 +772,19 @@ msgstr ""
 "tarkistettu."
 
 #. translators: 1: systems visitors are told about, 2: inventoried systems.
-#: admin/class-dashboard.php:1151
+#: admin/class-dashboard.php:1159
 #, php-format
 msgid "Systems: %1$s of %2$s shown to visitors."
 msgstr "Järjestelmät: %1$s/%2$s näytetään kävijöille."
 
 #. translators: 1: date, 2: human time difference.
-#: admin/class-dashboard.php:1206
+#: admin/class-dashboard.php:1214
 #, php-format
 msgid "since %1$s (%2$s)"
 msgstr "%1$s alkaen (%2$s)"
 
 #. translators: 1: date, 2: human time difference.
-#: admin/class-dashboard.php:1209
+#: admin/class-dashboard.php:1217
 #, php-format
 msgid "%1$s (in %2$s)"
 msgstr "%1$s (%2$s kuluttua)"
@@ -793,7 +793,7 @@ msgstr "%1$s (%2$s kuluttua)"
 msgid "Media is AI-generated"
 msgstr "Media on tekoälyn luoma"
 
-#: admin/class-media-library.php:123 admin/class-media-library.php:478
+#: admin/class-media-library.php:123 admin/class-media-library.php:482
 msgid "no declaration"
 msgstr "ei ilmoitusta"
 
@@ -809,7 +809,7 @@ msgstr "ihmisen digitaalinen työ (digitalCreation)"
 msgid "Not AI:"
 msgstr "Ei tekoälyä:"
 
-#: admin/class-media-library.php:136 admin/class-media-library.php:749
+#: admin/class-media-library.php:136 admin/class-media-library.php:759
 msgid ""
 "The file metadata could not be updated (file not writable). The label state "
 "in WordPress and the metadata inside the file may differ."
@@ -818,15 +818,15 @@ msgstr ""
 "Merkinnän tila WordPressissä ja tiedoston sisäiset metatiedot voivat poiketa"
 " toisistaan."
 
-#: admin/class-media-library.php:142 admin/class-media-library.php:728
+#: admin/class-media-library.php:142 admin/class-media-library.php:738
 msgid "Confirm AI label"
 msgstr "Vahvista tekoälymerkintä"
 
-#: admin/class-media-library.php:143 admin/class-media-library.php:729
+#: admin/class-media-library.php:143 admin/class-media-library.php:739
 msgid "Not AI, dismiss"
 msgstr "Ei tekoälyä, hylkää"
 
-#: admin/class-media-library.php:148 admin/class-media-library.php:746
+#: admin/class-media-library.php:148 admin/class-media-library.php:756
 msgid "Re-check file metadata"
 msgstr "Tarkista tiedoston metatiedot uudelleen"
 
@@ -834,11 +834,11 @@ msgstr "Tarkista tiedoston metatiedot uudelleen"
 msgid "Check delivery"
 msgstr "Tarkista toimitus"
 
-#: admin/class-media-library.php:163 admin/class-media-library.php:650
+#: admin/class-media-library.php:163 admin/class-media-library.php:660
 msgid "Show file metadata"
 msgstr "Näytä tiedoston metatiedot"
 
-#: admin/class-media-library.php:166 admin/class-media-library.php:743
+#: admin/class-media-library.php:166 admin/class-media-library.php:753
 msgid "AI content"
 msgstr "Tekoälysisältö"
 
@@ -919,25 +919,24 @@ msgid "hint"
 msgstr "viite"
 
 #: admin/class-media-library.php:78 admin/class-media-library.php:328
-#: admin/class-media-library.php:369 admin/class-media-library.php:758
+#: admin/class-media-library.php:369 admin/class-media-library.php:768
 #: admin/class-setup.php:113 admin/class-wizard.php:117
 #: includes/class-chatbot.php:357 includes/class-delivery.php:66
 #: includes/class-scanner.php:244 includes/class-scanner.php:320
 msgid "You are not allowed to do that."
 msgstr "Sinulla ei ole oikeutta tehdä tuota."
 
-#: admin/class-media-library.php:333 admin/class-media-library.php:767
+#: admin/class-media-library.php:333 admin/class-media-library.php:777
 #: includes/class-rest.php:243
 msgid "Unknown action."
 msgstr "Tuntematon toiminto."
 
-#: admin/class-media-library.php:374 admin/class-media-library.php:763
+#: admin/class-media-library.php:374 admin/class-media-library.php:773
 #: includes/class-delivery.php:73 includes/class-scanner.php:324
 msgid "Invalid attachment."
 msgstr "Virheellinen liitetiedosto."
 
-#. translators: %s: IPTC digital source type token.
-#: admin/class-media-library.php:459
+#: admin/class-media-library.php:463
 #, php-format
 msgid ""
 "This attachment is declared as not AI-made (%s). The declaration is written "
@@ -947,7 +946,7 @@ msgstr ""
 "Ilmoitus kirjoitetaan niihin tiedostoihin, joissa ei ole muuta digitaalista "
 "lähdetyyppiä."
 
-#: admin/class-media-library.php:461
+#: admin/class-media-library.php:465
 msgid ""
 "This attachment is labeled as AI-generated, so every file below should carry"
 " the declaration."
@@ -955,7 +954,7 @@ msgstr ""
 "Tämä liitetiedosto on merkitty tekoälyn luomaksi, joten jokaisessa alla "
 "olevassa tiedostossa pitäisi olla ilmoitus."
 
-#: admin/class-media-library.php:462
+#: admin/class-media-library.php:466
 msgid ""
 "This attachment is not labeled as AI-generated. Nothing is written into its "
 "files, and no declaration is expected below."
@@ -963,105 +962,105 @@ msgstr ""
 "Tätä liitetiedostoa ei ole merkitty tekoälyn luomaksi. Sen tiedostoihin ei "
 "kirjoiteta mitään, eikä alla odoteta ilmoitusta."
 
-#: admin/class-dashboard.php:436 admin/class-media-library.php:466
+#: admin/class-dashboard.php:436 admin/class-media-library.php:470
 msgid "Files"
 msgstr "Tiedostot"
 
-#: admin/class-media-library.php:469
+#: admin/class-media-library.php:473
 msgid "format cannot carry the declaration"
 msgstr "tiedostomuoto ei voi sisältää ilmoitusta"
 
-#: admin/class-media-library.php:472
+#: admin/class-media-library.php:476
 msgid "declaration present"
 msgstr "ilmoitus löytyy"
 
-#: admin/class-media-library.php:475
+#: admin/class-media-library.php:479
 msgid "declaration missing"
 msgstr "ilmoitus puuttuu"
 
-#: admin/class-media-library.php:487
+#: admin/class-media-library.php:491
 msgid "No readable file found for this attachment."
 msgstr "Tälle liitetiedostolle ei löytynyt luettavaa tiedostoa."
 
-#: admin/class-media-library.php:541
+#: admin/class-media-library.php:551
 msgid "Digital source type in the main file"
 msgstr "Digitaalinen lähdetyyppi päätiedostossa"
 
-#: admin/class-media-library.php:543
+#: admin/class-media-library.php:553
 msgid "None declared."
 msgstr "Ei ilmoitettu."
 
-#: admin/class-media-library.php:551
+#: admin/class-media-library.php:561
 msgid "Detection evidence"
 msgstr "Tunnistuksen näyttö"
 
-#: admin/class-media-library.php:557
+#: admin/class-media-library.php:567
 msgid "History"
 msgstr "Historia"
 
 #. translators: %s: previous declaration state (ai, detected, human,
 #. dismissed).
-#: admin/class-media-library.php:570
+#: admin/class-media-library.php:580
 #, php-format
 msgid "from %s"
 msgstr "aiemmin %s"
 
-#: admin/class-media-library.php:583
+#: admin/class-media-library.php:593
 msgid "XMP packet of the main file"
 msgstr "Päätiedoston XMP-paketti"
 
-#: admin/class-media-library.php:585
+#: admin/class-media-library.php:595
 msgid "This file carries no XMP block."
 msgstr "Tässä tiedostossa ei ole XMP-lohkoa."
 
-#: admin/class-media-library.php:638 admin/class-media-library.php:804
+#: admin/class-media-library.php:648 admin/class-media-library.php:814
 msgid "AI status: all"
 msgstr "Tekoälytila: kaikki"
 
-#: admin/class-media-library.php:639 admin/class-media-library.php:805
+#: admin/class-media-library.php:649 admin/class-media-library.php:815
 msgid "Only AI-labeled"
 msgstr "Vain tekoälyksi merkityt"
 
-#: admin/class-media-library.php:640 admin/class-media-library.php:690
-#: admin/class-media-library.php:770 admin/class-media-library.php:806
+#: admin/class-media-library.php:650 admin/class-media-library.php:700
+#: admin/class-media-library.php:780 admin/class-media-library.php:816
 msgid "Detected, needs review"
 msgstr "Tunnistettu, vaatii tarkistuksen"
 
-#: admin/class-media-library.php:641 admin/class-media-library.php:808
+#: admin/class-media-library.php:651 admin/class-media-library.php:818
 msgid "Without AI label"
 msgstr "Ilman tekoälymerkintää"
 
-#: admin/class-media-library.php:642 admin/class-media-library.php:807
+#: admin/class-media-library.php:652 admin/class-media-library.php:817
 msgid "Declared not AI (camera, human work)"
 msgstr "Ilmoitettu ei-tekoälyksi (kamera, ihmisen työ)"
 
-#: admin/class-media-library.php:643 admin/class-media-library.php:732
-#: admin/class-media-library.php:895
+#: admin/class-media-library.php:653 admin/class-media-library.php:742
+#: admin/class-media-library.php:905
 msgid "Mark as AI-generated"
 msgstr "Merkitse tekoälyn luomaksi"
 
-#: admin/class-media-library.php:644 admin/class-media-library.php:725
-#: admin/class-media-library.php:896
+#: admin/class-media-library.php:654 admin/class-media-library.php:735
+#: admin/class-media-library.php:906
 msgid "Remove AI label"
 msgstr "Poista tekoälymerkintä"
 
-#: admin/class-media-library.php:645
+#: admin/class-media-library.php:655
 msgid "Please select media first."
 msgstr "Valitse ensin mediatiedostoja."
 
-#: admin/class-media-library.php:646 admin/class-media-library.php:777
+#: admin/class-media-library.php:656 admin/class-media-library.php:787
 msgid "Updating the AI label failed."
 msgstr "Tekoälymerkinnän päivitys epäonnistui."
 
-#: admin/class-media-library.php:648
+#: admin/class-media-library.php:658
 msgid "Result"
 msgstr "Tulos"
 
-#: admin/class-media-library.php:649 admin/class-media-library.php:789
+#: admin/class-media-library.php:659 admin/class-media-library.php:799
 msgid "No AI provenance signals found in the file."
 msgstr "Tiedostosta ei löytynyt tekoälyn alkuperäsignaaleja."
 
-#: admin/class-media-library.php:651
+#: admin/class-media-library.php:661
 msgid ""
 "The label was set, but the metadata could not be written into the file. "
 "Check the write permissions of the uploads directory."
@@ -1069,13 +1068,13 @@ msgstr ""
 "Merkintä asetettiin, mutta metatietoja ei voitu kirjoittaa tiedostoon. "
 "Tarkista lataushakemiston kirjoitusoikeudet."
 
-#: admin/class-media-library.php:652
+#: admin/class-media-library.php:662
 msgid "Hide file metadata"
 msgstr "Piilota tiedoston metatiedot"
 
 #. translators: 1: number of files checked, 2: intact count, 3: stripped
 #. count, 4: count that could not be compared.
-#: admin/class-media-library.php:654
+#: admin/class-media-library.php:664
 #, php-format
 msgid ""
 "%1$d checked: %2$d delivered with the declaration, %3$d without, %4$d not "
@@ -1086,7 +1085,7 @@ msgstr ""
 
 #. translators: 1: processed count, 2: flagged count, 3: queued count, 4:
 #. skipped count.
-#: admin/class-media-library.php:656
+#: admin/class-media-library.php:666
 #, php-format
 msgid ""
 "%1$d scanned, %2$d auto-labeled, %3$d queued for review, %4$d skipped "
@@ -1095,40 +1094,39 @@ msgstr ""
 "%1$d skannattu, %2$d merkitty automaattisesti, %3$d tarkistusjonoon, %4$d "
 "ohitettu (jo päätetty)."
 
-#: admin/class-media-library.php:657
+#: admin/class-media-library.php:667
 msgid "Scan complete."
 msgstr "Skannaus valmis."
 
-#: admin/class-media-library.php:658
+#: admin/class-media-library.php:668
 msgid "Scan request failed. You can restart to continue."
 msgstr "Skannauspyyntö epäonnistui. Voit jatkaa käynnistämällä uudelleen."
 
-#: admin/class-media-library.php:669 includes/class-notice.php:305
+#: admin/class-media-library.php:679 includes/class-notice.php:305
 msgid "AI"
 msgstr "AI"
 
-#: admin/class-media-library.php:897
+#: admin/class-media-library.php:907
 msgid "Confirm detected AI label"
 msgstr "Vahvista tunnistettu tekoälymerkintä"
 
-#: admin/class-media-library.php:898
+#: admin/class-media-library.php:908
 msgid "Dismiss detected AI label"
 msgstr "Hylkää tunnistettu tekoälymerkintä"
 
-#: admin/class-media-library.php:899
+#: admin/class-media-library.php:909
 msgid "Declare as camera photo (not AI)"
 msgstr "Ilmoita kameravalokuvaksi (ei tekoälyä)"
 
-#: admin/class-media-library.php:900
+#: admin/class-media-library.php:910
 msgid "Declare as human work (not AI)"
 msgstr "Ilmoita ihmisen työksi (ei tekoälyä)"
 
-#: admin/class-media-library.php:735 admin/class-media-library.php:901
+#: admin/class-media-library.php:745 admin/class-media-library.php:911
 msgid "Remove \"not AI\" declaration"
 msgstr "Poista \"ei tekoälyä\" -ilmoitus"
 
-#. translators: %d: number of updated media files.
-#: admin/class-media-library.php:943
+#: admin/class-media-library.php:953
 #, php-format
 msgid "AI label updated for %d media file."
 msgid_plural "AI label updated for %d media files."
@@ -1649,7 +1647,7 @@ msgstr "Huomautuksen teksti"
 msgid "This site uses AI systems: %s."
 msgstr "Tämä sivusto käyttää tekoälyjärjestelmiä: %s."
 
-#. translators: %s is the literal placeholder token shown to the user.
+#. translators: %s: names of the visible AI systems.
 #: admin/class-settings.php:643
 #, php-format
 msgid ""
@@ -1993,21 +1991,6 @@ msgstr "Avaa tarkistusjono"
 #: admin/class-settings.php:944
 msgid "Print view"
 msgstr "Tulostusnäkymä"
-
-#: admin/class-settings.php:949
-msgid ""
-"The export lists every labeled, declared and pending file with its detection"
-" source, confidence, full history and the person behind each change. The "
-"print view adds a document hash over the facts, the guidance basis and the "
-"stated limitations; the same record is available at /wp-"
-"json/transparai/v1/report."
-msgstr ""
-"Vienti listaa jokaisen merkityn, ilmoitetun ja odottavan tiedoston "
-"tunnistuslähteineen, varmuusasteineen, koko historioineen ja kunkin "
-"muutoksen tehneine henkilöineen. Tulostusnäkymä lisää mukaan tiedoista "
-"lasketun dokumenttitiivisteen, ohjeistuksen perustan ja mainitut "
-"rajoitukset; sama tietue on saatavilla osoitteessa /wp-"
-"json/transparai/v1/report."
 
 #: admin/class-settings.php:965 admin/class-settings.php:967
 msgid "Scan existing library"
@@ -3036,29 +3019,29 @@ msgid "not checkable, the manifest has no data hash (an update manifest)"
 msgstr ""
 "ei tarkistettavissa, manifestissa ei ole datatiivistettä (päivitysmanifesti)"
 
-#: admin/class-media-library.php:432
+#: admin/class-media-library.php:436
 msgid "not checkable, unknown hash algorithm"
 msgstr "ei tarkistettavissa, tuntematon tiivistealgoritmi"
 
-#: admin/class-media-library.php:434
+#: admin/class-media-library.php:438
 msgid "not checked for video and ISO-BMFF containers"
 msgstr "ei tarkisteta video- ja ISO-BMFF-säiliöistä"
 
-#: admin/class-media-library.php:436
+#: admin/class-media-library.php:440
 msgid "not checked, the file is larger than 64 MB"
 msgstr "ei tarkistettu, tiedosto on yli 64 Mt"
 
-#: admin/class-media-library.php:438
+#: admin/class-media-library.php:442
 msgid "not checkable, the manifest could not be read completely"
 msgstr "ei tarkistettavissa, manifestia ei voitu lukea kokonaan"
 
-#: admin/class-media-library.php:483
+#: admin/class-media-library.php:487
 msgid "Content Credentials"
 msgstr "Content Credentials"
 
 #. translators: 1: number of files without Content Credentials, 2: total
 #. number of files.
-#: admin/class-media-library.php:501
+#: admin/class-media-library.php:505
 #, php-format
 msgid ""
 "Content Credentials are present in the original, but %1$d of %2$d files (the"
@@ -3070,7 +3053,7 @@ msgstr ""
 "vaikuta digitaaliseen lähdetyyppiin, jonka lisäosa kirjoittaa jokaiseen "
 "tiedostoon."
 
-#: admin/class-media-library.php:508
+#: admin/class-media-library.php:512
 msgid ""
 "The files changed since the last detection scan. Use Re-check to look at "
 "them again."
@@ -3079,35 +3062,35 @@ msgstr ""
 "Tarkista ne uudelleen painikkeella ”Tarkista tiedoston metatiedot "
 "uudelleen”."
 
-#: admin/class-media-library.php:514
+#: admin/class-media-library.php:518
 msgid "Content Credentials (C2PA)"
 msgstr "Content Credentials (C2PA)"
 
-#: admin/class-media-library.php:516
+#: admin/class-media-library.php:520
 msgid "Manifest matches the file bytes:"
 msgstr "Manifesti vastaa tiedoston tavuja:"
 
-#: admin/class-media-library.php:518
+#: admin/class-media-library.php:522
 msgid "Signer"
 msgstr "Allekirjoittaja"
 
-#: admin/class-media-library.php:519
+#: admin/class-media-library.php:523
 msgid "Organisation"
 msgstr "Organisaatio"
 
-#: admin/class-media-library.php:521
+#: admin/class-media-library.php:525
 msgid "Claim generator"
 msgstr "Claim-generaattori"
 
-#: admin/class-media-library.php:522
+#: admin/class-media-library.php:526
 msgid "Action time in the manifest"
 msgstr "Toiminnon aika manifestissa"
 
-#: admin/class-media-library.php:710
+#: admin/class-media-library.php:720
 msgid "The files changed since the last detection scan."
 msgstr "Tiedostot ovat muuttuneet viimeisimmän tunnistusskannauksen jälkeen."
 
-#: admin/class-media-library.php:710
+#: admin/class-media-library.php:720
 msgid "changed"
 msgstr "muuttunut"
 
@@ -3240,27 +3223,26 @@ msgstr ""
 msgid "not checked"
 msgstr "ei tarkistettu"
 
-#: admin/class-media-library.php:515
+#: admin/class-media-library.php:519
 msgid "Signature:"
 msgstr "Allekirjoitus:"
 
-#: admin/class-media-library.php:520
+#: admin/class-media-library.php:524
 msgid "Certificate issued by"
 msgstr "Varmenteen myöntäjä"
 
 #. translators: 1: date and time (UTC), 2: name of the time stamp authority.
-#: admin/class-media-library.php:532
+#: admin/class-media-library.php:536
 #, php-format
 msgid "Time stamp: %1$s UTC by %2$s (on the C2PA time stamp list)"
 msgstr "Aikaleima: %1$s UTC, myöntäjä %2$s (C2PA-aikaleimalistalla)"
 
-#. translators: 1: date and time (UTC), 2: name of the time stamp authority.
-#: admin/class-media-library.php:532
+#: admin/class-media-library.php:536
 #, php-format
 msgid "Time stamp: %1$s UTC by %2$s (not on the C2PA time stamp list)"
 msgstr "Aikaleima: %1$s UTC, myöntäjä %2$s (ei C2PA-aikaleimalistalla)"
 
-#: admin/class-media-library.php:538
+#: admin/class-media-library.php:542
 msgid ""
 "Checked on your server: the signature, the hashes of every part of the "
 "manifest, the certificate chain against the C2PA trust list and a time "
@@ -3540,7 +3522,6 @@ msgstr "Asetuksesi"
 msgid "Media library: %1$d of %2$d files scanned."
 msgstr "Mediakirjasto: %1$d/%2$d tiedostoa skannattu."
 
-#. translators: %s: badge style name.
 #: admin/class-wizard.php:431
 #, php-format
 msgid "Visible badge: on, style \"%s\"."
@@ -3576,7 +3557,7 @@ msgstr ""
 "Ohjausnäkymä pitää pisteet ja avoimet vaiheet näkyvillä. Ohjattu "
 "käyttöönotto on edelleen käytettävissä ohjausnäkymästä ja asetuksista."
 
-#: admin/class-dashboard.php:503 admin/class-settings.php:943
+#: admin/class-dashboard.php:511 admin/class-settings.php:943
 msgid "Export audit JSON"
 msgstr "Vie JSON-tarkastusraportti"
 
@@ -3600,7 +3581,7 @@ msgstr ""
 "ruudunlukijoiden käytettävissä."
 
 #. translators: 1: documented systems, 2: all systems.
-#: admin/class-dashboard.php:720
+#: admin/class-dashboard.php:728
 #, php-format
 msgid ""
 "%1$d of %2$d systems documented. Open the operator details under a system to"
@@ -3613,12 +3594,12 @@ msgstr ""
 " JSON-vientiin."
 
 #. translators: 1: number of filled fields, 2: number of fields.
-#: admin/class-dashboard.php:771
+#: admin/class-dashboard.php:779
 #, php-format
 msgid "Operator details (%1$d of %2$d filled in)"
 msgstr "Ylläpitäjän tiedot (%1$d/%2$d täytetty)"
 
-#: admin/class-dashboard.php:797
+#: admin/class-dashboard.php:805
 msgid "Save visibility and details"
 msgstr "Tallenna näkyvyys ja tiedot"
 
@@ -3728,7 +3709,7 @@ msgstr ""
 "Mitkä henkilö- tai liiketoimintatiedot päätyvät järjestelmään ja missä niitä"
 " käsitellään."
 
-#: admin/class-dashboard.php:621
+#: admin/class-dashboard.php:629
 msgid ""
 "Article 4 applies to every provider and deployer, whatever you answered "
 "above: you take measures that help the people who operate or use AI systems "
@@ -3840,7 +3821,7 @@ msgstr "Korjattu"
 msgid "Failed"
 msgstr "Epäonnistui"
 
-#: admin/class-media-library.php:803
+#: admin/class-media-library.php:813
 msgid "Filter by AI status"
 msgstr "Suodata tekoälytilan mukaan"
 
@@ -3859,3 +3840,58 @@ msgstr "Kuka vastaa chatissa?"
 #: admin/class-settings.php:605
 msgid "Where the notice appears"
 msgstr "Missä ilmoitus näkyy"
+
+#: admin/class-dashboard.php:440
+msgid "Scope"
+msgstr "Laajuus"
+
+#: admin/class-dashboard.php:443
+msgid "new files only"
+msgstr "vain uudet tiedostot"
+
+#: admin/class-dashboard.php:444
+msgid "all files"
+msgstr "kaikki tiedostot"
+
+#: admin/class-media-library.php:432
+msgid "not checkable, this kind of hash is only read in JPEG files"
+msgstr ""
+"ei tarkistettavissa, tämäntyyppinen tiiviste luetaan vain JPEG-tiedostoista"
+
+#: admin/class-media-library.php:434
+msgid ""
+"not checkable, the file consists of several parts and one of them may have "
+"been removed"
+msgstr ""
+"ei tarkistettavissa, tiedosto koostuu useista osista ja jokin niistä on "
+"voitu poistaa"
+
+#: admin/class-media-library.php:546
+msgid "Content Credentials stored online"
+msgstr "Verkkoon tallennetut Content Credentials -tiedot"
+
+#: admin/class-media-library.php:547
+msgid ""
+"The file only points to a manifest on another server. This plugin does not "
+"fetch it, and the reference alone does not say whether AI was used."
+msgstr ""
+"Tiedosto viittaa vain toisella palvelimella olevaan manifestiin. Tämä "
+"lisäosa ei nouda sitä, eikä viittaus yksin kerro, onko tekoälyä käytetty."
+
+#. translators: Example label. Keep {generator} and {site} unchanged.
+#: admin/class-settings.php:298
+msgid "{generator} prompted by {site}"
+msgstr "{generator}, kehote: {site}"
+
+#: admin/class-settings.php:949
+msgid ""
+"The export lists every labeled, declared and pending file with its detection"
+" source, confidence, full history and the person behind each change. The "
+"print view is made for filing and shows a checksum that reveals later "
+"changes."
+msgstr ""
+"Vienti listaa jokaisen merkityn, ilmoitetun ja odottavan tiedoston "
+"tunnistuslähteineen, varmuusasteineen, koko historioineen ja kunkin "
+"muutoksen tehneine henkilöineen. Tulostusnäkymä on tarkoitettu "
+"arkistointiin, ja siinä on tarkistussumma, joka paljastaa myöhemmät "
+"muutokset."
