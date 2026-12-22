@@ -116,6 +116,14 @@ final class ParsersTest extends TestCase {
 		$this->assertSame( 0x0FFFFFFF, TransparAI_Parsers::syncsafe( "\x7F\x7F\x7F\x7F" ) );
 	}
 
+	public function test_xmp_provenance_reads_web_addresses_only(): void {
+		$this->assertSame( 'https://cai.example/manifests/a?b=1&c=2', TransparAI_Parsers::xmp_provenance( '<rdf:Description dcterms:provenance="https://cai.example/manifests/a?b=1&amp;c=2"/>' ) );
+		$this->assertSame( 'https://cai.example/x', TransparAI_Parsers::xmp_provenance( "<dcterms:provenance>\n https://cai.example/x </dcterms:provenance>" ) );
+		$this->assertSame( '', TransparAI_Parsers::xmp_provenance( '<rdf:Description dcterms:provenance="self#jumbf=/c2pa/urn:x"/>' ) );
+		$this->assertSame( '', TransparAI_Parsers::xmp_provenance( '<rdf:Description dcterms:provenance="javascript:alert(1)"/>' ) );
+		$this->assertSame( '', TransparAI_Parsers::xmp_provenance( '' ) );
+	}
+
 	public function test_xmp_digital_source_types_all_three_forms(): void {
 		$element = TransparAI_Parsers::xmp_digital_source_types(
 			'<Iptc4xmpExt:DigitalSourceType>http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia</Iptc4xmpExt:DigitalSourceType>'

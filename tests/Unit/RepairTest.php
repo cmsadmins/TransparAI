@@ -72,6 +72,18 @@ final class RepairTest extends TestCase {
 		$this->assertTrue( TransparAI_Repair::files_changed( 61 ) );
 	}
 
+	public function test_only_the_attachment_metadata_row_triggers_a_check(): void {
+		global $trai_test_meta;
+		$this->attach_temp_file( 63, 'no image, so nothing is written' );
+		$trai_test_meta[63][ TransparAI_Meta::KEY_FLAG ] = '1';
+
+		TransparAI_Repair::on_metadata_saved( 1, 63, '_edit_lock' );
+		$this->assertTrue( TransparAI_Repair::files_changed( 63 ), 'Another meta key leaves the files alone' );
+
+		TransparAI_Repair::on_metadata_saved( 1, '63', '_wp_attachment_metadata' );
+		$this->assertFalse( TransparAI_Repair::files_changed( 63 ), 'Saved metadata syncs the files and stores their fingerprint' );
+	}
+
 	public function test_init_schedules_the_sweep_once(): void {
 		global $trai_test_cron;
 

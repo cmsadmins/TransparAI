@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 final class TransparAI_REST {
 
-	public const NAMESPACE = 'transparai/v1';
+	public const ROUTE_NAMESPACE = 'transparai/v1';
 
 	private const ACTIONS  = array( 'flag', 'unflag', 'confirm', 'dismiss', 'human_capture', 'human_creation', 'human_remove' );
 	private const STATUSES = array( 'flagged', 'detected', 'human', 'labeled', 'all' );
@@ -51,7 +51,7 @@ final class TransparAI_REST {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::ROUTE_NAMESPACE,
 			'/media',
 			array(
 				'methods'             => 'GET',
@@ -79,7 +79,7 @@ final class TransparAI_REST {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::ROUTE_NAMESPACE,
 			'/media/(?P<id>\d+)',
 			array(
 				array(
@@ -115,7 +115,7 @@ final class TransparAI_REST {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::ROUTE_NAMESPACE,
 			'/media/(?P<id>\d+)/scan',
 			array(
 				'methods'             => 'POST',
@@ -126,7 +126,7 @@ final class TransparAI_REST {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::ROUTE_NAMESPACE,
 			'/report',
 			array(
 				'methods'             => 'GET',

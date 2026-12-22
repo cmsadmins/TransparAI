@@ -295,7 +295,7 @@ th{background:#f6f7f7;}
 									esc_html__( 'Placeholders: %1$s (detected or manually set generator) and %2$s (site title), e.g. %3$s. Images without a known generator fall back to the default label.', 'transparai' ),
 									'<code>{generator}</code>',
 									'<code>{site}</code>',
-									'<code>' . esc_html( '{generator} prompted by {site}' ) . '</code>'
+									'<code>' . esc_html( /* translators: Example label. Keep {generator} and {site} unchanged. */ __( '{generator} prompted by {site}', 'transparai' ) ) . '</code>'
 								);
 								?>
 							</p>
@@ -946,7 +946,7 @@ th{background:#f6f7f7;}
 							<a class="trai-btn trai-btn--ghost" href="<?php echo esc_url( TransparAI_Setup::url() ); ?>"><?php esc_html_e( 'Open setup', 'transparai' ); ?></a>
 						<?php endif; ?>
 				</p>
-				<p class="description"><?php esc_html_e( 'The export lists every labeled, declared and pending file with its detection source, confidence, full history and the person behind each change. The print view adds a document hash over the facts, the guidance basis and the stated limitations; the same record is available at /wp-json/transparai/v1/report.', 'transparai' ); ?></p>
+				<p class="description"><?php esc_html_e( 'The export lists every labeled, declared and pending file with its detection source, confidence, full history and the person behind each change. The print view is made for filing and shows a checksum that reveals later changes.', 'transparai' ); ?></p>
 			</section>
 		<?php
 	}
@@ -1030,6 +1030,21 @@ th{background:#f6f7f7;}
 			. '<rect x="32.3" y="31" width="16.3" height="9.6" rx="1.2" fill="#ff6800"/>'
 			. '<path d="M36.9 38.3 L38.85 33.3 L40.8 38.3 M37.6 36.6 h2.5 M43.7 33.3 v5" fill="none" stroke="#fffffe" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
 			. '</svg>';
+	}
+
+	/**
+	 * The mark for the admin menu. WordPress paints every fill of a menu icon
+	 * in one colour, so the shapes have to be holes instead of colours.
+	 */
+	public static function menu_mark(): string {
+		return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20"><path fill="#a7aaad" fill-rule="evenodd" d="'
+			. 'M1 3h17v7.5h-1.5v-6h-14v10H9V16H1z'
+			. 'M13 6a1.3 1.3 0 1 1 0 2.6A1.3 1.3 0 0 1 13 6z'
+			. 'M3.5 13.5l4-6.5 2.6 4.2H9v2.3z'
+			. 'M10.2 11.7H19v6h-8.8z'
+			. 'M11.4 16.6l1.7-3.8h1.2l1.7 3.8h-1.2l-.3-.8h-1.6l-.3.8z'
+			. 'M16.7 12.8h1.2v3.8h-1.2z'
+			. '"/></svg>';
 	}
 
 	/**

@@ -44,7 +44,7 @@ final class TransparAI_Dashboard {
 	 * page hook prefix (transparai_page_*) from it.
 	 */
 	public static function menu(): void {
-		$icon = 'data:image/svg+xml;base64,' . base64_encode( TransparAI_Settings::logo_mark() ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- data URI for the menu icon, the documented way to ship an SVG icon.
+		$icon = 'data:image/svg+xml;base64,' . base64_encode( TransparAI_Settings::menu_mark() ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- data URI for the menu icon, the documented way to ship an SVG icon.
 		add_menu_page( 'TransparAI', 'TransparAI', 'manage_options', self::MENU, array( self::class, 'render_dashboard' ), $icon, 81 );
 
 		$pages = array(
@@ -437,11 +437,19 @@ final class TransparAI_Dashboard {
 			'checked'  => __( 'Checked', 'transparai' ),
 			'repaired' => __( 'Repaired', 'transparai' ),
 			'failed'   => __( 'Failed', 'transparai' ),
+			'mode'     => __( 'Scope', 'transparai' ),
+		);
+		$modes  = array(
+			'missing' => __( 'new files only', 'transparai' ),
+			'all'     => __( 'all files', 'transparai' ),
 		);
 		$parts  = array();
 		foreach ( $details as $key => $value ) {
 			if ( is_array( $value ) ) {
 				$value = implode( ' ', array_map( 'strval', $value ) );
+			}
+			if ( 'mode' === $key ) {
+				$value = $modes[ $value ] ?? $value;
 			}
 			$parts[] = ( $labels[ $key ] ?? $key ) . ': ' . (string) $value;
 		}

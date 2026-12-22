@@ -118,12 +118,23 @@ final class TransparAI_C2PA {
 		$info['signer_cn'] = $parsed['signer_cn'];
 		$info['signer_o']  = $parsed['signer_o'];
 
-		if ( null === $parsed['hash_data'] ) {
-			$info['reason'] = 'no_hash_data';
+		if ( null !== $parsed['hash_data'] ) {
+			$check = self::hash_check( $data, $parsed['hash_data'], $parsed['claim_alg'], $location['ranges'], self::allowed_ranges( $data, $format ) );
+		} elseif ( null !== $parsed['hash_boxes'] && 'jpeg' === $format ) {
+			$check = self::box_hash_check( $data, $parsed['hash_boxes'], $parsed['claim_alg'], $location['ranges'], self::allowed_ranges( $data, $format ) );
+		} else {
+			$info['reason'] = null === $parsed['hash_boxes'] ? 'no_hash_data' : 'box_hash';
 			return $info;
 		}
 
-		$check          = self::hash_check( $data, $parsed['hash_data'], $parsed['claim_alg'], $location['ranges'], self::allowed_ranges( $data, $format ) );
+		/*
+		 * A file made of several parts (a photo with its gain map) may lose an
+		 * optional part and still be what was signed. The list of parts is not
+		 * evaluated here, so a changed total proves nothing against the image.
+		 */
+		if ( 'mismatch' === $check['state'] && '' === $check['reason'] && $parsed['multi_part'] ) {
+			$check = self::check_result( 'unsupported', 'multi_part', $check['alg'] );
+		}
 		$info['hash']   = $check['state'];
 		$info['reason'] = $check['reason'];
 		$info['alg']    = $check['alg'];
@@ -635,7 +646,7 @@ final class TransparAI_C2PA {
 	 * The facts this plugin reads from a manifest store: the active manifest's
 	 * hash assertion, generator, first action time and signer subject.
 	 *
-	 * @return array{manifests:int, hash_data:array|null, claim_alg:string, generator:string, when:string, signer_cn:string, signer_o:string}|null
+	 * @return array{manifests:int, hash_data:array|null, hash_boxes:array|null, multi_part:bool, claim_alg:string, generator:string, when:string, signer_cn:string, signer_o:string}|null
 	 */
 	public static function parse_store( string $store ): ?array {
 		$top = self::jumbf_boxes( $store, 0, strlen( $store ) );
@@ -663,13 +674,15 @@ final class TransparAI_C2PA {
 		}
 
 		$out = array(
-			'manifests' => count( $manifests ),
-			'hash_data' => null,
-			'claim_alg' => '',
-			'generator' => '',
-			'when'      => '',
-			'signer_cn' => '',
-			'signer_o'  => '',
+			'manifests'  => count( $manifests ),
+			'hash_data'  => null,
+			'hash_boxes' => null,
+			'multi_part' => false,
+			'claim_alg'  => '',
+			'generator'  => '',
+			'when'       => '',
+			'signer_cn'  => '',
+			'signer_o'   => '',
 		);
 
 		$assertions = self::jumbf_find( $parts, 'c2pa.assertions' );
@@ -683,7 +696,15 @@ final class TransparAI_C2PA {
 						$out['hash_data'] = $decoded;
 					}
 				}
-				$actions = self::jumbf_find( $list, 'c2pa.actions' );
+				$boxes = self::jumbf_find( $list, 'c2pa.hash.boxes' );
+				if ( null !== $boxes ) {
+					$decoded = self::jumbf_cbor( $store, $boxes );
+					if ( is_array( $decoded ) ) {
+						$out['hash_boxes'] = $decoded;
+					}
+				}
+				$out['multi_part'] = null !== self::jumbf_find( $list, 'c2pa.hash.multi-asset' );
+				$actions           = self::jumbf_find( $list, 'c2pa.actions' );
 				if ( null !== $actions ) {
 					$decoded = self::jumbf_cbor( $store, $actions );
 					$when    = $decoded['actions'][0]['when'] ?? '';
@@ -829,6 +850,172 @@ final class TransparAI_C2PA {
 			return self::check_result( 'mismatch', $broken, $alg );
 		}
 		return self::check_result( hash_equals( $expected, $actual ) ? 'match' : 'mismatch', '', $alg );
+	}
+
+	/**
+	 * Check a c2pa.hash.boxes assertion against a JPEG (C2PA 2.2 sections
+	 * 15.12.3 and 18.7). The list has to name every box of the file in order;
+	 * the manifest store is the one box that is not hashed.
+	 *
+	 * @param string                          $data           Complete file bytes (own marks removed).
+	 * @param array<string, mixed>            $assertion      Decoded assertion: alg?, boxes:[{names, hash, alg?, excluded?, exclusions?}].
+	 * @param string                          $claim_alg      The claim's default algorithm.
+	 * @param array<int, array{0:int, 1:int}> $store_ranges   File ranges of the containers carrying the store.
+	 * @param array<int, array{0:int, 1:int}> $allowed_ranges Ranges the format allows to exclude besides the store.
+	 * @return array{state:string, reason:string, alg:string} state: match|mismatch|unsupported.
+	 */
+	public static function box_hash_check( string $data, array $assertion, string $claim_alg, array $store_ranges, array $allowed_ranges = array() ): array {
+		$default = is_string( $assertion['alg'] ?? null ) ? $assertion['alg'] : $claim_alg;
+		$default = '' === $default ? 'sha256' : strtolower( $default );
+		$boxes   = self::jpeg_boxes( $data, $store_ranges );
+		$maps    = $assertion['boxes'] ?? null;
+		if ( null === $boxes || ! is_array( $maps ) || array() === $maps ) {
+			return self::check_result( 'unsupported', 'bad_boxes', $default );
+		}
+
+		$listed = array();
+		foreach ( $maps as $map ) {
+			$names = is_array( $map ) ? ( $map['names'] ?? null ) : null;
+			if ( ! is_array( $names ) || array() === $names || array_filter( $names, 'is_string' ) !== $names ) {
+				return self::check_result( 'unsupported', 'bad_boxes', $default );
+			}
+			$listed = array_merge( $listed, array_values( $names ) );
+		}
+		if ( array_column( $boxes, 0 ) !== $listed ) {
+			/* A list that walks on into a second picture (MPF) is valid, but not read here. */
+			$second = count( array_keys( $listed, 'SOI', true ) ) > 1;
+			return self::check_result( $second ? 'unsupported' : 'mismatch', $second ? 'multi_part' : '', $default );
+		}
+
+		$at = 0;
+		foreach ( $maps as $map ) {
+			$own = array_slice( $boxes, $at, count( $map['names'] ) );
+			$at += count( $own );
+			if ( array( 'C2PA' ) === array_column( $own, 0 ) ) {
+				continue;
+			}
+			if ( true === ( $map['excluded'] ?? false ) ) {
+				/* Exif and XMP may be left out, as with a data hash; nothing else may. */
+				if ( array() !== array_diff( array_column( $own, 0 ), array( 'APP1' ) ) ) {
+					return self::check_result( 'mismatch', 'exclusion_not_allowed', $default );
+				}
+				continue;
+			}
+			$alg = is_string( $map['alg'] ?? null ) ? strtolower( $map['alg'] ) : $default;
+			if ( ! isset( self::ALGS[ $alg ] ) ) {
+				return self::check_result( 'unsupported', 'unknown_alg', $alg );
+			}
+
+			$pos = $own[0][1];
+			$end = $own[ count( $own ) - 1 ][1] + $own[ count( $own ) - 1 ][2];
+			$ctx = hash_init( self::ALGS[ $alg ] );
+			foreach ( (array) ( $map['exclusions'] ?? array() ) as $exclusion ) {
+				$index = is_array( $exclusion ) ? ( $exclusion['boxIndex'] ?? 0 ) : null;
+				$box   = is_int( $index ) ? ( $own[ $index ] ?? null ) : null;
+				if ( null === $box || ! is_int( $exclusion['start'] ?? null ) || ! is_int( $exclusion['length'] ?? null ) ) {
+					return self::check_result( 'unsupported', 'bad_exclusions', $default );
+				}
+				$from = $box[1] + $exclusion['start'];
+				$to   = $from + $exclusion['length'];
+				if ( $from < $pos || $to < $from || $to > $box[1] + $box[2] ) {
+					return self::check_result( 'unsupported', 'bad_exclusions', $default );
+				}
+				$allowed = array_filter( $allowed_ranges, static fn( array $range ): bool => $range[0] <= $from && $to <= $range[0] + $range[1] );
+				if ( array() === $allowed ) {
+					return self::check_result( 'mismatch', 'exclusion_not_allowed', $default );
+				}
+				hash_update( $ctx, substr( $data, $pos, $from - $pos ) );
+				$pos = $to;
+			}
+			hash_update( $ctx, substr( $data, $pos, $end - $pos ) );
+			$expected = $map['hash'] ?? null;
+			if ( ! is_string( $expected ) || ! hash_equals( $expected, hash_final( $ctx, true ) ) ) {
+				return self::check_result( 'mismatch', '', $default );
+			}
+		}
+		return self::check_result( 'match', '', $default );
+	}
+
+	/**
+	 * The boxes of a JPEG as the general box hash names them: one per marker
+	 * segment, scan data with its SOS or RSTn marker, each run of manifest
+	 * store segments as one "C2PA" box, bytes after EOI as "c2pa.after".
+	 *
+	 * @param array<int, array{0:int, 1:int}> $store_ranges File ranges of the store segments, in file order.
+	 * @return array<int, array{0:string, 1:int, 2:int}>|null Name, start, length; null when the file cannot be walked.
+	 */
+	private static function jpeg_boxes( string $data, array $store_ranges ): ?array {
+		$named  = array(
+			0x01 => 'TEM',
+			0xC4 => 'DHT',
+			0xC8 => 'JPG',
+			0xCC => 'DAC',
+			0xD9 => 'EOI',
+			0xDA => 'SOS',
+			0xDB => 'DQT',
+			0xDC => 'DNL',
+			0xDD => 'DRI',
+			0xDE => 'DHP',
+			0xDF => 'EXP',
+			0xFE => 'COM',
+		);
+		$family = array(
+			0xC0 => 'SOF',
+			0xD0 => 'RST',
+			0xE0 => 'APP',
+			0xF0 => 'JPG',
+		);
+		if ( "\xFF\xD8" !== substr( $data, 0, 2 ) ) {
+			return null;
+		}
+		$stores = array_column( $store_ranges, 1, 0 );
+		$boxes  = array( array( 'SOI', 0, 2 ) );
+		$length = strlen( $data );
+		$pos    = 2;
+		/* The cap keeps a file made of nothing but markers from filling the memory. */
+		for ( $left = 65536; $left > 0 && $pos + 2 <= $length; --$left ) {
+			if ( isset( $stores[ $pos ] ) ) {
+				$last = count( $boxes ) - 1;
+				if ( 'C2PA' === $boxes[ $last ][0] ) {
+					$boxes[ $last ][2] += $stores[ $pos ];
+				} else {
+					$boxes[] = array( 'C2PA', $pos, $stores[ $pos ] );
+				}
+				$pos += $stores[ $pos ];
+				continue;
+			}
+			$marker = ord( $data[ $pos + 1 ] );
+			$name   = $named[ $marker ] ?? ( isset( $family[ $marker & 0xF0 ] ) && $marker < 0xFE && 0xD8 !== $marker ? $family[ $marker & 0xF0 ] . ( $marker & 0x0F ) : '' );
+			if ( "\xFF" !== $data[ $pos ] || '' === $name ) {
+				return null;
+			}
+			if ( 'EOI' === $name ) {
+				$boxes[] = array( $name, $pos, 2 );
+				$pos    += 2;
+				if ( $pos < $length ) {
+					$boxes[] = array( 'c2pa.after', $pos, $length - $pos );
+				}
+				return $boxes;
+			}
+			$restart = 0xD0 === ( $marker & 0xF8 );
+			$size    = 2;
+			if ( ! $restart && 0x01 !== $marker ) {
+				if ( $pos + 4 > $length ) {
+					return null;
+				}
+				$size += unpack( 'n', substr( $data, $pos + 2, 2 ) )[1];
+			}
+			if ( $restart || 'SOS' === $name ) {
+				/* Entropy-coded data runs to the next marker that is not a stuffed FF00. */
+				if ( 1 !== preg_match( '/\xFF[^\x00]/', $data, $match, PREG_OFFSET_CAPTURE, min( $length, $pos + $size ) ) ) {
+					return null;
+				}
+				$size = $match[0][1] - $pos;
+			}
+			$boxes[] = array( $name, $pos, $size );
+			$pos    += $size;
+		}
+		return null;
 	}
 
 	/**

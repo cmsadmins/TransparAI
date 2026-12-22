@@ -139,7 +139,9 @@ final class FrontendTest extends TestCase {
 		$prop = new ReflectionProperty( TransparAI_Frontend::class, 'rendered_ids' );
 		if ( PHP_VERSION_ID < 80100 ) {
 			// No effect since 8.1, deprecated (= test error) since 8.5.
-			$prop->setAccessible( true );
+			if ( PHP_VERSION_ID < 80100 ) {
+				$prop->setAccessible( true );
+			}
 		}
 		$prop->setValue( null, array() );
 	}

@@ -18,7 +18,9 @@ final class ShortLabelTooltipTest extends TestCase {
 
 	private function badge(): string {
 		$method = new ReflectionMethod( TransparAI_Frontend::class, 'badge_html' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		return $method->invoke( null, 55 );
 	}
 

@@ -878,6 +878,17 @@ final class TransparAI_Parsers {
 	 * ------------------------------------------------------------------- */
 
 	/**
+	 * Address of a C2PA manifest kept outside the file (dcterms:provenance),
+	 * '' when the packet names none or it is no web address.
+	 */
+	public static function xmp_provenance( string $xmp ): string {
+		if ( 1 !== preg_match( '#\bdcterms:provenance(?:\s*=\s*"|\s*>\s*)(https?://[^"<\s]+)#', $xmp, $match ) ) {
+			return '';
+		}
+		return html_entity_decode( $match[1], ENT_QUOTES | ENT_XML1, 'UTF-8' );
+	}
+
+	/**
 	 * Extract all IPTC DigitalSourceType values from an XMP packet.
 	 *
 	 * Understands the element form, the attribute form, and rdf Bag/Seq/Alt

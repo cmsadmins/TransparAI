@@ -159,14 +159,18 @@ final class C2paVerifyTest extends TestCase {
 	 */
 	public function test_chain_checks_every_issuer( array $chain, string $anchor, string $expected ): void {
 		$method = new ReflectionMethod( TransparAI_C2PA_Verify::class, 'chain_trust' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		$der = array_map( fn( string $name ): string => $this->pki_der( $name ), $chain );
 		$this->assertSame( $expected, $method->invoke( null, $der, array( $this->pki_pem( $anchor ) ), time() ) );
 	}
 
 	public function test_signer_profile_rejects_misused_certificates(): void {
 		$method = new ReflectionMethod( TransparAI_C2PA_Verify::class, 'signer_profile_ok' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		$profile = fn( string $name ): bool => $method->invoke( null, openssl_x509_parse( $this->pki_pem( $name ) ) );
 
 		$this->assertTrue( $profile( 'leaf' ) );
@@ -190,7 +194,9 @@ final class C2paVerifyTest extends TestCase {
 		$key  = sodium_crypto_sign_publickey( $pair );
 
 		$method = new ReflectionMethod( TransparAI_C2PA_Verify::class, 'verify_signature' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		$this->assertTrue( $method->invoke( null, -8, $data, $sig, $this->der_cert( self::ED25519_ALG, $key ) ) );
 		$this->assertFalse( $method->invoke( null, -8, $data, $sig, $this->der_cert( self::EC_P256_ALG, $key ) ), 'Ed25519 key bits under an EC key OID' );
 	}
@@ -202,7 +208,9 @@ final class C2paVerifyTest extends TestCase {
 		$sig    = sodium_crypto_sign_detached( $tbs, sodium_crypto_sign_secretkey( $pair ) );
 
 		$method = new ReflectionMethod( TransparAI_C2PA_Verify::class, 'cert_signed_by' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		$plain = $this->der( 0x30, $tbs . self::ED25519_ALG . $this->der( 0x03, "\x00" . $sig ) );
 		$this->assertTrue( $method->invoke( null, $plain, $issuer ) );
 		$with_null = $this->der( 0x30, $tbs . $this->der( 0x30, "\x06\x03\x2b\x65\x70" . "\x05\x00" ) . $this->der( 0x03, "\x00" . $sig ) );
@@ -248,7 +256,9 @@ distinguished_name = dn
 		}
 
 		$method = new ReflectionMethod( TransparAI_C2PA_Verify::class, 'verify_signature' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		$der = (string) base64_decode( (string) preg_replace( '/-----[^-]+-----|\s+/', '', $pem ) );
 		return (bool) $method->invoke( null, -7, $data, $raw, $der );
 	}

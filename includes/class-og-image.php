@@ -477,7 +477,7 @@ final class TransparAI_Og_Image {
 		$crop_h = (int) round( self::HEIGHT * $ratio );
 		imagefill( $canvas, 0, 0, (int) imagecolorallocate( $canvas, 255, 255, 255 ) ); /* Transparent PNGs on white. */
 		imagecopyresampled( $canvas, $photo, 0, 0, (int) ( ( $src_w - $crop_w ) / 2 ), (int) ( ( $src_h - $crop_h ) / 2 ), self::WIDTH, self::HEIGHT, $crop_w, $crop_h );
-		imagedestroy( $photo );
+		self::free( $photo );
 
 		$badge = self::badge( $spec );
 		if ( null !== $badge ) {
@@ -488,11 +488,11 @@ final class TransparAI_Og_Image {
 			$y      = str_starts_with( (string) $spec['position'], 'top' ) ? $margin : self::HEIGHT - $margin - $h;
 			imagealphablending( $canvas, true );
 			imagecopy( $canvas, $badge, $x, $y, 0, 0, $w, $h );
-			imagedestroy( $badge );
+			self::free( $badge );
 		}
 
 		$ok = imagejpeg( $canvas, $target, 85 );
-		imagedestroy( $canvas );
+		self::free( $canvas );
 		return $ok;
 	}
 
@@ -515,7 +515,7 @@ final class TransparAI_Og_Image {
 			$w     = (int) round( imagesx( $icon ) * $h / imagesy( $icon ) );
 			$badge = self::transparent( $w, $h );
 			imagecopyresampled( $badge, $icon, 0, 0, 0, 0, $w, $h, imagesx( $icon ), imagesy( $icon ) );
-			imagedestroy( $icon );
+			self::free( $icon );
 			return self::fade( $badge, (int) $spec['opacity'] );
 		}
 
@@ -560,7 +560,7 @@ final class TransparAI_Og_Image {
 
 		$small = self::transparent( (int) ceil( $w / self::SUPERSAMPLE ), (int) ceil( $h / self::SUPERSAMPLE ) );
 		imagecopyresampled( $small, $big, 0, 0, 0, 0, imagesx( $small ), imagesy( $small ), $w, $h );
-		imagedestroy( $big );
+		self::free( $big );
 		return self::fade( $small, (int) $spec['opacity'] );
 	}
 
@@ -661,5 +661,17 @@ final class TransparAI_Og_Image {
 			}
 		}
 		return $image;
+	}
+
+	/**
+	 * Release an image on PHP 7.4. Since PHP 8.0 the memory goes with the
+	 * object, and calling imagedestroy() is deprecated as of PHP 8.5.
+	 *
+	 * @param resource|\GdImage $image GD image.
+	 */
+	private static function free( $image ): void {
+		if ( PHP_VERSION_ID < 80000 ) {
+			imagedestroy( $image );
+		}
 	}
 }
