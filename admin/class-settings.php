@@ -295,7 +295,7 @@ th{background:#f6f7f7;}
 									esc_html__( 'Placeholders: %1$s (detected or manually set generator) and %2$s (site title), e.g. %3$s. Images without a known generator fall back to the default label.', 'transparai' ),
 									'<code>{generator}</code>',
 									'<code>{site}</code>',
-									'<code>' . esc_html( '{generator} prompted by {site}' ) . '</code>'
+									'<code>' . esc_html( /* translators: Example label. Keep {generator} and {site} unchanged. */ __( '{generator} prompted by {site}', 'transparai' ) ) . '</code>'
 								);
 								?>
 							</p>
@@ -946,7 +946,7 @@ th{background:#f6f7f7;}
 							<a class="trai-btn trai-btn--ghost" href="<?php echo esc_url( TransparAI_Setup::url() ); ?>"><?php esc_html_e( 'Open setup', 'transparai' ); ?></a>
 						<?php endif; ?>
 				</p>
-				<p class="description"><?php esc_html_e( 'The export lists every labeled, declared and pending file with its detection source, confidence, full history and the person behind each change. The print view adds a document hash over the facts, the guidance basis and the stated limitations; the same record is available at /wp-json/transparai/v1/report.', 'transparai' ); ?></p>
+				<p class="description"><?php esc_html_e( 'The export lists every labeled, declared and pending file with its detection source, confidence, full history and the person behind each change. The print view is made for filing and shows a checksum that reveals later changes.', 'transparai' ); ?></p>
 			</section>
 		<?php
 	}

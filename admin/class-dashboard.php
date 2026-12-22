@@ -437,11 +437,19 @@ final class TransparAI_Dashboard {
 			'checked'  => __( 'Checked', 'transparai' ),
 			'repaired' => __( 'Repaired', 'transparai' ),
 			'failed'   => __( 'Failed', 'transparai' ),
+			'mode'     => __( 'Scope', 'transparai' ),
+		);
+		$modes  = array(
+			'missing' => __( 'new files only', 'transparai' ),
+			'all'     => __( 'all files', 'transparai' ),
 		);
 		$parts  = array();
 		foreach ( $details as $key => $value ) {
 			if ( is_array( $value ) ) {
 				$value = implode( ' ', array_map( 'strval', $value ) );
+			}
+			if ( 'mode' === $key ) {
+				$value = $modes[ $value ] ?? $value;
 			}
 			$parts[] = ( $labels[ $key ] ?? $key ) . ': ' . (string) $value;
 		}
