@@ -3,7 +3,7 @@ Contributors: contexlabs
 Tags: eu ai act, ai compliance, ai disclosure, content credentials, c2pa
 Requires at least: 6.2
 Tested up to: 7.2
-Stable tag: 1.1.13
+Stable tag: 1.1.14
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -247,6 +247,12 @@ TransparAI is a technical tool, not legal advice, and is provided "as is" withou
 
 == Changelog ==
 
+= 1.1.14 =
+* Fixed: WordPress 7.1 and newer resizes uploads in the browser. The sizes made there now carry the AI declaration right after the upload instead of after the next hourly check.
+* Content Credentials: JPEG files signed with a box hash are checked against their content. A changed file that consists of several parts is reported as not checkable instead of changed.
+* File inspection: shows when Content Credentials are only stored online. Nothing is fetched.
+* Tested with WordPress 7.2 and PHP 8.6, without deprecation notices. New menu icon and plainer wording in the activity log and the export section.
+
 = 1.1.13 =
 * EU AI Act: the timeline follows Regulation (EU) 2026/1744. New dates 2 December 2026 (machine-readable marking for generators already on the market, new bans) and 2 December 2027 (high-risk AI in Annex III); high-risk AI in regulated products moves to 2 August 2028. The Article 4 texts describe measures that support AI literacy, without a required level.
 * Content Credentials: the signature check now ties every algorithm to the key it belongs to, as c2patool does.
@@ -344,6 +350,9 @@ TransparAI is a technical tool, not legal advice, and is provided "as is" withou
 * Initial release: C2PA, XMP/IPTC, PNG-chunk, EXIF, MP4 and MP3 detection with a camera rule and a review queue; visible badge with overlay guard, per-image override and CSS utility classes; IPTC digital source type written as XMP into JPEG, PNG, WebP and AVIF with auto-repair; Schema.org JSON-LD; page-cache purging; WP-CLI; integrations for AI Engine, AI Power, Elementor AI and WordPress AI; no external requests.
 
 == Upgrade Notice ==
+
+= 1.1.14 =
+Images resized in the browser by WordPress 7.1 and newer get the AI declaration in every size right after the upload. Ready for WordPress 7.2 and PHP 8.6. Settings are untouched.
 
 = 1.1.13 =
 Timeline and Article 4 texts updated to the AI Act amendment of July 2026, stricter signature check and accessibility fixes in the admin. Settings are untouched.

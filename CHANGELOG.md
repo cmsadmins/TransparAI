@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.14 (2026-12-22)
 
 - Uploads processed in the browser (WordPress 7.1+, Chromium): the sizes made by the browser reach the
   attachment only with the metadata save that ends the upload, after the filters the writer uses. They
