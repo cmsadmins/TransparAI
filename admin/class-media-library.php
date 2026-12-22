@@ -542,7 +542,7 @@ final class TransparAI_Media_Library {
 			$html .= '</ul><p class="trai-inspect-note">' . esc_html__( 'Checked on your server: the signature, the hashes of every part of the manifest, the certificate chain against the C2PA trust list and a time stamp. Certificate revocation is not checked.', 'transparai' ) . '</p></div>';
 		}
 
-		if ( '' !== $data['cloud'] ) {
+		if ( null === $c2pa && '' !== $data['cloud'] ) {
 			$html .= '<div class="trai-inspect-section"><h4>' . esc_html__( 'Content Credentials stored online', 'transparai' ) . '</h4><p>'
 				. esc_html__( 'The file only points to a manifest on another server. This plugin does not fetch it, and the reference alone does not say whether AI was used.', 'transparai' )
 				. '</p><p><code class="trai-inspect-term">' . esc_html( $data['cloud'] ) . '</code></p></div>';

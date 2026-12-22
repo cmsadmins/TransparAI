@@ -16,6 +16,8 @@
   `TransparAI_REST::NAMESPACE` is now `TransparAI_REST::ROUTE_NAMESPACE`. CI covers PHP 8.6.
 - Activity log names the scan scope in words, the export section is shorter, the example label can be
   translated. Tested with WordPress 7.2.
+- Admin menu: a one-colour icon. WordPress paints every fill of a menu icon, which turned the logo into a
+  solid block.
 
 ## 1.1.13 (2026-11-10)
 
