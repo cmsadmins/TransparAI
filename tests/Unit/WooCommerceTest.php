@@ -18,7 +18,9 @@ final class WooCommerceTest extends TestCase {
 		TransparAI_WooCommerce::unmute();
 		$prop = new ReflectionProperty( TransparAI_Frontend::class, 'rendered_ids' );
 		if ( PHP_VERSION_ID < 80100 ) {
-			$prop->setAccessible( true );
+			if ( PHP_VERSION_ID < 80100 ) {
+				$prop->setAccessible( true );
+			}
 		}
 		$prop->setValue( null, array() );
 	}

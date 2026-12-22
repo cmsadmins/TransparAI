@@ -20,7 +20,9 @@ final class HumanLabelTest extends TestCase {
 		trai_test_reset();
 		$prop = new ReflectionProperty( TransparAI_Frontend::class, 'rendered_ids' );
 		if ( PHP_VERSION_ID < 80100 ) {
-			$prop->setAccessible( true );
+			if ( PHP_VERSION_ID < 80100 ) {
+				$prop->setAccessible( true );
+			}
 		}
 		$prop->setValue( null, array() );
 	}
