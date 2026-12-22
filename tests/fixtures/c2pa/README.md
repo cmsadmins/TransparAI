@@ -40,6 +40,13 @@ MIT or Apache-2.0). The `adobe-20220124-*` files are from the C2PA public test f
 (https://github.com/c2pa-org/public-testfiles, `legacy/1.4/image/jpeg`), licensed CC BY-SA 4.0,
 copyright Adobe and the C2PA.
 
+## Hash fixtures
+
+| File | Purpose |
+|---|---|
+| `box-hash.jpg`, `box-hash-progressive.jpg` | general box hash (`c2pa.hash.boxes`) instead of a data hash, baseline and progressive scans; signed with c2pa-python 0.39.2 and the public c2pa-rs test key |
+| `multi-asset.jpg` | data hash plus a `c2pa.hash.multi-asset` assertion, signed with c2patool 0.27.23 |
+
 ## Certificate chain fixtures (`pki/`)
 
 ECDSA P-256 certificates without keys, made with OpenSSL by `scripts/make-pki-fixtures.sh` in the

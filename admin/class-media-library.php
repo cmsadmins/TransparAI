@@ -428,6 +428,10 @@ final class TransparAI_Media_Library {
 		switch ( $reason ) {
 			case 'no_hash_data':
 				return __( 'not checkable, the manifest has no data hash (an update manifest)', 'transparai' );
+			case 'box_hash':
+				return __( 'not checkable, this kind of hash is only read in JPEG files', 'transparai' );
+			case 'multi_part':
+				return __( 'not checkable, the file consists of several parts and one of them may have been removed', 'transparai' );
 			case 'unknown_alg':
 				return __( 'not checkable, unknown hash algorithm', 'transparai' );
 			case 'bmff':
@@ -536,6 +540,12 @@ final class TransparAI_Media_Library {
 				) . '</li>';
 			}
 			$html .= '</ul><p class="trai-inspect-note">' . esc_html__( 'Checked on your server: the signature, the hashes of every part of the manifest, the certificate chain against the C2PA trust list and a time stamp. Certificate revocation is not checked.', 'transparai' ) . '</p></div>';
+		}
+
+		if ( '' !== $data['cloud'] ) {
+			$html .= '<div class="trai-inspect-section"><h4>' . esc_html__( 'Content Credentials stored online', 'transparai' ) . '</h4><p>'
+				. esc_html__( 'The file only points to a manifest on another server. This plugin does not fetch it, and the reference alone does not say whether AI was used.', 'transparai' )
+				. '</p><p><code class="trai-inspect-term">' . esc_html( $data['cloud'] ) . '</code></p></div>';
 		}
 
 		$html .= '<div class="trai-inspect-section"><h4>' . esc_html__( 'Digital source type in the main file', 'transparai' ) . '</h4>';

@@ -204,7 +204,7 @@ final class TransparAI_Writer {
 	 * panel in the media library: one row per file plus the raw XMP packet of
 	 * the main file. Reading only, nothing is written or repaired here.
 	 *
-	 * @return array{files: array<int, array{name:string, format:string, marked:bool|null, size:int, c2pa:bool}>, xmp: string, terms: array<int, string>}
+	 * @return array{files: array<int, array{name:string, format:string, marked:bool|null, size:int, c2pa:bool}>, xmp: string, terms: array<int, string>, cloud: string}
 	 */
 	public static function inspect( int $attachment_id ): array {
 		$main  = (string) get_attached_file( $attachment_id );
@@ -237,6 +237,7 @@ final class TransparAI_Writer {
 			'files' => $files,
 			'xmp'   => $xmp,
 			'terms' => $terms,
+			'cloud' => TransparAI_Parsers::xmp_provenance( $xmp ),
 		);
 	}
 

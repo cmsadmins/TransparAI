@@ -181,6 +181,91 @@ final class C2paTest extends TestCase {
 		$this->assertSame( 'match', $allowed['state'], 'an exclusion inside an allowed range' );
 	}
 
+	/**
+	 * Files signed by c2patool with a general box hash instead of a data hash.
+	 *
+	 * @return array<string, array{string}>
+	 */
+	public function box_hash_fixtures(): array {
+		return array(
+			'baseline'    => array( 'box-hash.jpg' ),
+			'progressive' => array( 'box-hash-progressive.jpg' ),
+		);
+	}
+
+	/**
+	 * @dataProvider box_hash_fixtures
+	 */
+	public function test_box_hash_binds_the_file( string $fixture ): void {
+		$data = (string) file_get_contents( trai_fixture( $fixture ) );
+		$info = TransparAI_C2PA::summary( $data, 'jpeg' );
+		$this->assertSame( array( 'match', '' ), array( $info['hash'], $info['reason'] ) );
+
+		$pixel                          = $data;
+		$pixel[ strlen( $data ) - 6 ] = chr( ord( $data[ strlen( $data ) - 6 ] ) ^ 1 );
+		$this->assertSame( 'mismatch', TransparAI_C2PA::summary( $pixel, 'jpeg' )['hash'], 'Changed scan data' );
+		$this->assertSame( 'mismatch', TransparAI_C2PA::summary( $data . 'tail', 'jpeg' )['hash'], 'Bytes after EOI are not listed' );
+
+		$comment = "\xFF\xFE\x00\x04hi";
+		$this->assertSame( 'mismatch', TransparAI_C2PA::summary( substr( $data, 0, 2 ) . $comment . substr( $data, 2 ), 'jpeg' )['hash'], 'An unlisted box' );
+		$this->assertSame( 'unsupported', TransparAI_C2PA::summary( substr( $data, 0, -2 ), 'jpeg' )['hash'], 'No EOI, the boxes cannot be walked' );
+	}
+
+	public function test_box_hash_rules_for_exclusions_and_broken_lists(): void {
+		$data     = (string) file_get_contents( trai_fixture( 'box-hash.jpg' ) );
+		$location = TransparAI_C2PA::store_location( $data, 'jpeg' );
+		$good     = TransparAI_C2PA::parse_store( $location['store'] )['hash_boxes'];
+		$check    = static function ( array $assertion ) use ( $data, $location ): array {
+			$result = TransparAI_C2PA::box_hash_check( $data, $assertion, 'sha256', $location['ranges'] );
+			return array( $result['state'], $result['reason'] );
+		};
+		$this->assertSame( array( 'match', '' ), $check( $good ) );
+
+		foreach ( $good['boxes'] as $i => $map ) {
+			if ( array( 'C2PA' ) === $map['names'] ) {
+				continue;
+			}
+			$changed                                = $good;
+			$changed['boxes'][ $i ]['excluded'] = true;
+			$this->assertSame( array( 'mismatch', 'exclusion_not_allowed' ), $check( $changed ), implode( ' ', $map['names'] ) . ' must stay hashed' );
+
+			$changed                                  = $good;
+			$changed['boxes'][ $i ]['exclusions'] = array(
+				array(
+					'start'  => 0,
+					'length' => 1,
+				),
+			);
+			$this->assertSame( array( 'mismatch', 'exclusion_not_allowed' ), $check( $changed ) );
+			$changed['boxes'][ $i ]['exclusions'][0]['length'] = PHP_INT_MAX;
+			$this->assertSame( 'unsupported', $check( $changed )[0], 'A range outside the box' );
+			$changed['boxes'][ $i ]['exclusions'][0]['boxIndex'] = array();
+			$this->assertSame( 'unsupported', $check( $changed )[0], 'A box index that is no number' );
+		}
+
+		$changed = $good;
+		array_pop( $changed['boxes'] );
+		$this->assertSame( 'mismatch', $check( $changed )[0], 'A box left out of the list' );
+		$changed['boxes'][] = array( 'names' => array( 7 ) );
+		$this->assertSame( array( 'unsupported', 'bad_boxes' ), $check( $changed ) );
+		$this->assertSame( array( 'unsupported', 'bad_boxes' ), $check( array( 'boxes' => array() ) ) );
+		$changed        = $good;
+		$changed['alg'] = 'md5';
+		foreach ( array_keys( $changed['boxes'] ) as $i ) {
+			unset( $changed['boxes'][ $i ]['alg'] );
+		}
+		$this->assertSame( array( 'unsupported', 'unknown_alg' ), $check( $changed ) );
+	}
+
+	public function test_a_file_of_several_parts_is_not_called_changed(): void {
+		$data = (string) file_get_contents( trai_fixture( 'multi-asset.jpg' ) );
+		$this->assertSame( 'match', TransparAI_C2PA::summary( $data, 'jpeg' )['hash'] );
+
+		$info = TransparAI_C2PA::summary( $data . 'a second picture', 'jpeg' );
+		$this->assertSame( array( 'unsupported', 'multi_part' ), array( $info['hash'], $info['reason'] ) );
+		$this->assertSame( 'mismatch', TransparAI_C2PA::summary( (string) file_get_contents( trai_fixture( 'signed.jpg' ) ) . 'tail', 'jpeg' )['hash'], 'Without the list of parts it stays a mismatch' );
+	}
+
 	public function test_only_jpeg_exif_and_xmp_payloads_may_be_excluded(): void {
 		$exif = "Exif\0\0" . str_repeat( 'e', 20 );
 		$xmp  = TransparAI_Parsers::XMP_HEADER_JPEG . '<x/>';
