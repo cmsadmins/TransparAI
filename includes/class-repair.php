@@ -45,6 +45,8 @@ final class TransparAI_Repair {
 	 */
 	public static function init(): void {
 		add_filter( 'wp_update_attachment_metadata', array( self::class, 'on_metadata_update' ), PHP_INT_MAX - 10, 2 );
+		add_action( 'added_post_meta', array( self::class, 'on_metadata_saved' ), 20, 3 );
+		add_action( 'updated_post_meta', array( self::class, 'on_metadata_saved' ), 20, 3 );
 		add_filter( 'wp_generate_attachment_metadata', array( self::class, 'on_metadata_generate' ), 20, 2 );
 		add_filter( 'wp_edited_image_metadata', array( self::class, 'on_edited_copy' ), 20, 3 );
 		add_action( self::CRON_HOOK, array( self::class, 'verify_batch' ) );
@@ -188,6 +190,22 @@ final class TransparAI_Repair {
 			TransparAI_Writer::sync_attachment( $attachment_id );
 		}
 		return $metadata;
+	}
+
+	/**
+	 * Attachment metadata reached the database. Uploads processed in the
+	 * browser (WordPress 7.1+) name their sizes for the first time in the
+	 * save that ends the upload, so the filters above, which run before it,
+	 * cannot see those files yet.
+	 *
+	 * @param int|mixed    $meta_id   Meta row ID.
+	 * @param int|mixed    $object_id Attachment ID.
+	 * @param string|mixed $meta_key  Meta key.
+	 */
+	public static function on_metadata_saved( $meta_id, $object_id, $meta_key ): void {
+		if ( '_wp_attachment_metadata' === $meta_key ) {
+			self::on_metadata_update( null, (int) $object_id );
+		}
 	}
 
 	/**

@@ -114,6 +114,7 @@ update_option(
 			'schema_output' => '1',
 			'page_notice'   => '1',
 			'autodetect'    => '1',
+			'auto_repair'   => '1',
 			'mode_certain'  => 'flag',
 		)
 	)
@@ -172,6 +173,80 @@ if ( file_exists( $fixture ) ) {
 	trai_e2e_check( 'auto' === get_post_meta( $detected, TransparAI_Meta::KEY_MARKED_BY, true ), 'auto flag is attributed to the scanner' );
 } else {
 	trai_e2e_check( false, 'detection fixture present (run `php tests/fixtures/make-fixtures.php`)' );
+}
+
+/* ---------------------------------------------------------------------------
+ * Stage: browser-side processing (WordPress 7.1+). The original goes to
+ * POST /media, every size to /sideload, and /finalize stores the metadata
+ * after our filters ran, so the sizes are not in the database yet.
+ * ------------------------------------------------------------------------- */
+
+/**
+ * Send one file body to a media route, as the browser pipeline does.
+ *
+ * @param array<string, mixed> $params Request parameters.
+ * @return array<string, mixed> Response data, empty on an error.
+ */
+function trai_e2e_send_file( string $route, string $path, string $name, array $params ): array {
+	$request = new WP_REST_Request( 'POST', $route );
+	$request->set_query_params( $params );
+	$request->set_header( 'Content-Type', (string) wp_get_image_mime( $path ) );
+	$request->set_header( 'Content-Disposition', 'attachment; filename="' . $name . '"' );
+	$request->set_body( (string) file_get_contents( $path ) );
+	$response = rest_do_request( $request );
+	if ( $response->is_error() ) {
+		echo '        ' . esc_html( $response->as_error()->get_error_message() ) . "\n";
+		return array();
+	}
+	return (array) $response->get_data();
+}
+
+if ( function_exists( 'wp_is_client_side_media_processing_enabled' ) ) {
+	/* Core switches the routes on per secure host; WP-CLI has no host. */
+	add_filter( 'wp_client_side_media_processing_enabled', '__return_true' );
+	$trai_e2e_user = get_current_user_id();
+	wp_set_current_user( (int) get_users( array( 'role' => 'administrator', 'number' => 1, 'fields' => 'ID' ) )[0] );
+	$trai_e2e_write = new ReflectionMethod( 'TransparAI_Writer', 'write_file' );
+
+	foreach ( array( 'jpeg' => 'jpg', 'png' => 'png', 'webp' => 'webp', 'avif' => 'avif' ) as $trai_e2e_format => $trai_e2e_ext ) {
+		$trai_e2e_encode = 'image' . $trai_e2e_format;
+		if ( ! function_exists( $trai_e2e_encode ) || ! wp_image_editor_supports( array( 'mime_type' => 'image/' . $trai_e2e_format ) ) ) {
+			trai_e2e_check( false, 'browser pipeline ' . $trai_e2e_format . ': the server can create test images' );
+			continue;
+		}
+		$trai_e2e_files = array();
+		foreach ( array( 'full' => array( 1200, 900 ), 'scaled' => array( 1100, 825 ), 'medium' => array( 300, 225 ), 'thumbnail' => array( 150, 150 ) ) as $trai_e2e_size => $trai_e2e_dim ) {
+			$trai_e2e_img = imagecreatetruecolor( $trai_e2e_dim[0], $trai_e2e_dim[1] );
+			imagefilledellipse( $trai_e2e_img, 90, 90, 80, 60, (int) imagecolorallocate( $trai_e2e_img, 250, 120, 40 ) );
+			$trai_e2e_files[ $trai_e2e_size ] = wp_tempnam( 'trai-e2e-' . $trai_e2e_size );
+			$trai_e2e_encode( $trai_e2e_img, $trai_e2e_files[ $trai_e2e_size ] );
+		}
+		$trai_e2e_write->invoke( null, $trai_e2e_files['full'], $trai_e2e_format, 'generated' );
+
+		$trai_e2e_base = 'trai-e2e-browser-' . $trai_e2e_format;
+		$trai_e2e_made = trai_e2e_send_file( '/wp/v2/media', $trai_e2e_files['full'], $trai_e2e_base . '.' . $trai_e2e_ext, array( 'generate_sub_sizes' => false, 'convert_format' => false ) );
+		$trai_e2e_id   = (int) ( $trai_e2e_made['id'] ?? 0 );
+		$trai_e2e_cleanup['posts'][] = $trai_e2e_id;
+		trai_e2e_check( $trai_e2e_id > 0 && TransparAI_Meta::is_flagged( $trai_e2e_id ), 'browser pipeline ' . $trai_e2e_format . ': the original is detected and labeled' );
+
+		$trai_e2e_sizes = array();
+		foreach ( array( 'scaled' => '-scaled', 'medium' => '-300x225', 'thumbnail' => '-150x150' ) as $trai_e2e_size => $trai_e2e_suffix ) {
+			$trai_e2e_sizes[] = trai_e2e_send_file( '/wp/v2/media/' . $trai_e2e_id . '/sideload', $trai_e2e_files[ $trai_e2e_size ], $trai_e2e_base . $trai_e2e_suffix . '.' . $trai_e2e_ext, array( 'image_size' => $trai_e2e_size, 'convert_format' => false ) );
+		}
+		$trai_e2e_request = new WP_REST_Request( 'POST', '/wp/v2/media/' . $trai_e2e_id . '/finalize' );
+		$trai_e2e_request->set_body_params( array( 'sub_sizes' => array_values( array_filter( $trai_e2e_sizes ) ) ) );
+		$trai_e2e_done = rest_do_request( $trai_e2e_request );
+
+		$trai_e2e_paths    = TransparAI_Writer::attachment_files( $trai_e2e_id );
+		$trai_e2e_unmarked = array_filter( $trai_e2e_paths, static fn( string $path ): bool => ! TransparAI_Writer::file_is_marked( $path ) );
+		trai_e2e_check( ! $trai_e2e_done->is_error() && 4 === count( $trai_e2e_paths ), 'browser pipeline ' . $trai_e2e_format . ': finalized with original, scaled and two sizes, got ' . count( $trai_e2e_paths ) );
+		trai_e2e_check( array() === $trai_e2e_unmarked, 'browser pipeline ' . $trai_e2e_format . ': every file is marked after finalize, unmarked: ' . implode( ' ', array_map( 'basename', $trai_e2e_unmarked ) ) );
+		trai_e2e_check( ! TransparAI_Repair::files_changed( $trai_e2e_id ) && '' === (string) get_post_meta( $trai_e2e_id, TransparAI_Meta::KEY_WRITE_ERROR, true ), 'browser pipeline ' . $trai_e2e_format . ': fingerprint is current, no write error' );
+		array_map( 'wp_delete_file', $trai_e2e_files );
+	}
+	wp_set_current_user( $trai_e2e_user );
+} else {
+	echo "  skip  browser pipeline (WordPress before 7.1)\n";
 }
 
 /* ---------------------------------------------------------------------------
